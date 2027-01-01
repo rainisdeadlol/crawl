@@ -1,0 +1,30 @@
+{
+ "kind": "experiment",
+ "name": "smoke-pair",
+ "sha": "b440643aac56",
+ "corpus": 3,
+ "reps": 2,
+ "outputs_identical": true,
+ "mismatches": 0,
+ "old": {
+  "median_ms": 0.472,
+  "stdev_ms": 2.314,
+  "iqr_ms": [
+   0.0,
+   1.604
+  ],
+  "min_ms": 0.0,
+  "max_ms": 5.943
+ },
+ "new": {
+  "median_ms": 0.005,
+  "stdev_ms": 0.425,
+  "iqr_ms": [
+   0.001,
+   0.802
+  ],
+  "min_ms": 0.001,
+  "max_ms": 0.85
+ },
+ "verdict": "faster-and-identical"
+}

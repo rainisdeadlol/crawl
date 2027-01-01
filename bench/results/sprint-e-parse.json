@@ -1,0 +1,50 @@
+{
+ "kind": "parse",
+ "pages": 8,
+ "total_calls": 66,
+ "total_ms": 45.33,
+ "sites": [
+  {
+   "site": "utils.py:424:load_html",
+   "caller": "utils.py:424:load_html",
+   "calls": 16,
+   "total_ms": 26.93,
+   "mean_ms": 1.683
+  },
+  {
+   "site": "readability_lxml.py:140:get_article",
+   "caller": "readability_lxml.py:140:get_article",
+   "calls": 16,
+   "total_ms": 0.4,
+   "mean_ms": 0.025
+  },
+  {
+   "site": "utils.py:351:fromstring_bytes",
+   "caller": "utils.py:351:fromstring_bytes",
+   "calls": 16,
+   "total_ms": 3.1,
+   "mean_ms": 0.194
+  },
+  {
+   "site": "extract.py:1074:_parse",
+   "caller": "extract.py:1074:_parse",
+   "calls": 8,
+   "total_ms": 14.65,
+   "mean_ms": 1.832
+  },
+  {
+   "site": "readability_lxml.py:236:transform_misused_divs_into_paragraphs",
+   "caller": "readability_lxml.py:236:transform_misused_divs_into_paragraphs",
+   "calls": 6,
+   "total_ms": 0.14,
+   "mean_ms": 0.024
+  },
+  {
+   "site": "readability_lxml.py:242:transform_misused_divs_into_paragraphs",
+   "caller": "readability_lxml.py:242:transform_misused_divs_into_paragraphs",
+   "calls": 4,
+   "total_ms": 0.11,
+   "mean_ms": 0.027
+  }
+ ]
+}

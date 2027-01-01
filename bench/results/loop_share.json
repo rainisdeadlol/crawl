@@ -1,0 +1,19 @@
+{
+ "profile_single_crawl": {
+  "total_profiled_s": 0.585,
+  "crawl/adapters/extract.py": 0.113,
+  "~/.local/share/uv/python/cpython-3.14.11-linux-x86_64-gnu/lib/python3.14/asyncio/base_events.py": 0.097,
+  "~/.local/share/uv/python/cpython-3.14.11-linux-x86_64-gnu/lib/python3.14/asyncio/runners.py": 0.068,
+  ".venv/lib/python3.14/site-packages/trafilatura/core.py": 0.049,
+  "~": 0.043,
+  "~/.local/share/uv/python/cpython-3.14.11-linux-x86_64-gnu/lib/python3.14/asyncio/events.py": 0.033,
+  "crawl/pipeline.py": 0.032,
+  "crawl/api.py": 0.029
+ },
+ "batch_loop": {
+  "batch": "16 medium pages, in-process gather (shared_limiters)",
+  "asyncio_median_ms": 1908.0,
+  "uvloop_median_ms": 1904.5,
+  "delta_pct": -0.2
+ }
+}

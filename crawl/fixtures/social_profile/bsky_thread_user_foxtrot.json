@@ -1,0 +1,201 @@
+{
+ "thread": {
+  "post": {
+   "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z",
+   "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+   "author": {
+    "did": "did:plc:2jas2nlgpaygmujrjamoftj7",
+    "handle": "pleasebegneiss.bsky.social",
+    "displayName": "slate",
+    "pronouns": "he/him",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2jas2nlgpaygmujrjamoftj7/bafkreiajfc2urkuobgnoxnnxoipgfzzjwwhpec56dzvjktzx76ohkrtnmi",
+    "associated": {
+     "activitySubscription": {
+      "allowSubscriptions": "followers"
+     }
+    },
+    "labels": [],
+    "createdAt": "2023-04-28T01:20:59.722Z"
+   },
+   "record": {
+    "$type": "app.bsky.feed.post",
+    "createdAt": "2026-12-03T02:45:13.470Z",
+    "langs": [
+     "en"
+    ],
+    "text": "soldier: what are you writing in?\n\ncolonel: my jolonel"
+   },
+   "bookmarkCount": 950,
+   "replyCount": 152,
+   "repostCount": 6040,
+   "likeCount": 25323,
+   "quoteCount": 148,
+   "indexedAt": "2026-12-03T02:45:14.545Z",
+   "labels": []
+  },
+  "replies": [
+   {
+    "post": {
+     "uri": "at://did:plc:zqtzpyzp3npylqbaendhpmcm/app.bsky.feed.post/3n3qz6zs5422j",
+     "cid": "bafyreib2zlyvacsn44d7km7rovwnip46nxarhd2o7irp3neechcl2nizs4",
+     "author": {
+      "did": "did:plc:zqtzpyzp3npylqbaendhpmcm",
+      "handle": "badgermash.bsky.social",
+      "displayName": "Ba! Humbadger",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zqtzpyzp3npylqbaendhpmcm/bafkreidfvm6hagynsj5r4w7k7utv6qx4o6ncm47vf22qmqo35t5r7uubs4",
+      "associated": {
+       "chat": {
+        "allowIncoming": "following"
+       },
+       "activitySubscription": {
+        "allowSubscriptions": "followers"
+       }
+      },
+      "labels": [],
+      "createdAt": "2023-09-08T19:05:33.165Z"
+     },
+     "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-03T09:57:35.905Z",
+      "langs": [
+       "en"
+      ],
+      "reply": {
+       "parent": {
+        "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+        "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z"
+       },
+       "root": {
+        "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+        "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z"
+       }
+      },
+      "text": "Medical Officer: Where does it hurt?\nMajor: My jaw."
+     },
+     "bookmarkCount": 0,
+     "replyCount": 1,
+     "repostCount": 0,
+     "likeCount": 2,
+     "quoteCount": 0,
+     "indexedAt": "2026-12-03T09:57:37.946Z",
+     "labels": []
+    },
+    "replies": [
+     {
+      "post": {
+       "uri": "at://did:plc:zqtzpyzp3npylqbaendhpmcm/app.bsky.feed.post/3n3qzcsldms2j",
+       "cid": "bafyreievzpkbnrrnvxqhkl4wdrxajfptjc4efdy6ynvkg4clpjxcgooy2u",
+       "author": {
+        "did": "did:plc:zqtzpyzp3npylqbaendhpmcm",
+        "handle": "badgermash.bsky.social",
+        "displayName": "Ba! Humbadger",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zqtzpyzp3npylqbaendhpmcm/bafkreidfvm6hagynsj5r4w7k7utv6qx4o6ncm47vf22qmqo35t5r7uubs4",
+        "associated": {
+         "chat": {
+          "allowIncoming": "following"
+         },
+         "activitySubscription": {
+          "allowSubscriptions": "followers"
+         }
+        },
+        "labels": [],
+        "createdAt": "2023-09-08T19:05:33.165Z"
+       },
+       "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-03T09:59:42.568Z",
+        "langs": [
+         "en"
+        ],
+        "reply": {
+         "parent": {
+          "cid": "bafyreib2zlyvacsn44d7km7rovwnip46nxarhd2o7irp3neechcl2nizs4",
+          "uri": "at://did:plc:zqtzpyzp3npylqbaendhpmcm/app.bsky.feed.post/3n3qz6zs5422j"
+         },
+         "root": {
+          "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+          "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z"
+         }
+        },
+        "text": "Medical Officer: Where does it hurt:\n\nPrivates: 😳😳😳"
+       },
+       "bookmarkCount": 0,
+       "replyCount": 0,
+       "repostCount": 0,
+       "likeCount": 3,
+       "quoteCount": 0,
+       "indexedAt": "2026-12-03T09:59:44.743Z",
+       "labels": []
+      },
+      "replies": [],
+      "threadContext": {},
+      "$type": "app.bsky.feed.defs#threadViewPost"
+     }
+    ],
+    "threadContext": {},
+    "$type": "app.bsky.feed.defs#threadViewPost"
+   },
+   {
+    "post": {
+     "uri": "at://did:plc:zqlgzf6tjixvouzi5nfi55tb/app.bsky.feed.post/3n3r3oajogs2f",
+     "cid": "bafyreieijezxbrhlccl66df2yz6lpr7q4nv4dgqshnulfzkkgzohgvpffi",
+     "author": {
+      "did": "did:plc:zqlgzf6tjixvouzi5nfi55tb",
+      "handle": "blueskiesatnight.bsky.social",
+      "displayName": "Blue Skies at Night",
+      "pronouns": "he/him",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zqlgzf6tjixvouzi5nfi55tb/bafkreidcbekj7l6tk437aere5ck3u6f2wjrmq74dp6oj66gpfa4krhcoo4",
+      "associated": {
+       "chat": {
+        "allowIncoming": "following"
+       },
+       "activitySubscription": {
+        "allowSubscriptions": "followers"
+       }
+      },
+      "labels": [
+       {
+        "src": "did:plc:zqlgzf6tjixvouzi5nfi55tb",
+        "uri": "at://did:plc:zqlgzf6tjixvouzi5nfi55tb/app.bsky.actor.profile/self",
+        "cid": "bafyreia36sjbmjnvbrvvq763usixkfpgfzkjb4w6dt5q2w2loalolyoiga",
+        "val": "!no-unauthenticated",
+        "cts": "1970-01-01T00:00:00.000Z"
+       }
+      ],
+      "createdAt": "2023-12-19T22:19:10.621Z"
+     },
+     "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-03T10:41:53.771Z",
+      "langs": [
+       "en"
+      ],
+      "reply": {
+       "parent": {
+        "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+        "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z"
+       },
+       "root": {
+        "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+        "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z"
+       }
+      },
+      "text": "Just reading about Garfield and Nolomal"
+     },
+     "bookmarkCount": 0,
+     "replyCount": 0,
+     "repostCount": 0,
+     "likeCount": 4,
+     "quoteCount": 0,
+     "indexedAt": "2026-12-03T10:41:55.044Z",
+     "labels": []
+    },
+    "replies": [],
+    "threadContext": {},
+    "$type": "app.bsky.feed.defs#threadViewPost"
+   }
+  ],
+  "threadContext": {},
+  "$type": "app.bsky.feed.defs#threadViewPost"
+ }
+}

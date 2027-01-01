@@ -1,0 +1,80 @@
+{
+  "crawl_status": "ok",
+  "crawl_text_chars": 2108,
+  "counts_per_record": {
+    "is_challenge": 12,
+    "js_shell": 2,
+    "lxml_parse": 7
+  },
+  "times_per_record_ms": {
+    "is_challenge": 13.355,
+    "js_shell": 0.585,
+    "lxml_parse": 3.787
+  },
+  "is_challenge_fast_path_5_6MB": 0.155,
+  "is_challenge_decode_lower_141KB": 88.437,
+  "is_challenge_marker_scan": 274.375,
+  "trafilatura_entries_top10": [
+    [
+      "<module>",
+      0.0004,
+      0.0024,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0845,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0748,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0697,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0052,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0509,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0001,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0389,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0066,
+      1
+    ],
+    [
+      "<module>",
+      0.0001,
+      0.0026,
+      1
+    ]
+  ],
+  "trafilatura_total_tt_s": 0.0013
+}

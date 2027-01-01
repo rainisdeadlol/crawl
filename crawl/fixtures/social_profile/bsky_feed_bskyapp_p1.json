@@ -1,0 +1,453 @@
+{
+ "cursor": "2026-11-05T00:43:21.644Z",
+ "feed": [
+  {
+   "post": {
+    "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z",
+    "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+    "author": {
+     "did": "did:plc:2jas2nlgpaygmujrjamoftj7",
+     "handle": "pleasebegneiss.bsky.social",
+     "displayName": "slate",
+     "pronouns": "he/him",
+     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2jas2nlgpaygmujrjamoftj7/bafkreiajfc2urkuobgnoxnnxoipgfzzjwwhpec56dzvjktzx76ohkrtnmi",
+     "associated": {
+      "activitySubscription": {
+       "allowSubscriptions": "followers"
+      }
+     },
+     "labels": [],
+     "createdAt": "2023-04-28T01:20:59.722Z"
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "createdAt": "2026-12-03T02:45:13.470Z",
+     "langs": [
+      "en"
+     ],
+     "text": "soldier: what are you writing in?\n\ncolonel: my jolonel"
+    },
+    "bookmarkCount": 950,
+    "replyCount": 152,
+    "repostCount": 6040,
+    "likeCount": 25323,
+    "quoteCount": 148,
+    "indexedAt": "2026-12-03T02:45:14.545Z",
+    "labels": []
+   },
+   "reason": {
+    "by": {
+     "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+     "handle": "bsky.app",
+     "displayName": "Bluesky",
+     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka",
+     "associated": {
+      "chat": {
+       "allowIncoming": "none"
+      },
+      "activitySubscription": {
+       "allowSubscriptions": "followers"
+      }
+     },
+     "labels": [],
+     "createdAt": "2023-04-12T04:53:57.057Z",
+     "verification": {
+      "verifications": [],
+      "verifiedStatus": "none",
+      "trustedVerifierStatus": "valid"
+     },
+     "status": {
+      "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.actor.status/self",
+      "cid": "bafyreihkojqw7p22odgjcbzjh5sh4vrntow24sd4nvntpqnddrd5pqma44",
+      "record": {
+       "$type": "app.bsky.actor.status",
+       "createdAt": "2026-10-20T16:00:37.680Z",
+       "durationMinutes": 60,
+       "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+         "$type": "app.bsky.embed.external#external",
+         "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+         "thumb": {
+          "$type": "blob",
+          "ref": {
+           "$link": "bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+          },
+          "mimeType": "image/jpeg",
+          "size": 195438
+         },
+         "title": "e.w. niedermeyer is live on Streamplace",
+         "uri": "https://stream.place/niedermeyer.online"
+        }
+       },
+       "status": "app.bsky.actor.status#live"
+      },
+      "status": "app.bsky.actor.status#live",
+      "embed": {
+       "external": {
+        "uri": "https://stream.place/niedermeyer.online",
+        "title": "e.w. niedermeyer is live on Streamplace",
+        "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+       },
+       "$type": "app.bsky.embed.external#view"
+      },
+      "labels": [],
+      "expiresAt": "2026-10-20T17:00:37.680Z",
+      "isActive": false
+     }
+    },
+    "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.repost/3n3rx3lfb4b2e",
+    "cid": "bafyreiecibqxydtof3dfmm6i7w4unao6tgujyivqyeaaofph22iwnjk5vi",
+    "indexedAt": "2026-12-03T18:52:32.546Z",
+    "$type": "app.bsky.feed.defs#reasonRepost"
+   },
+   "opThreadPostIndex": 1,
+   "opThreadPostCount": 2
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:u2agvzw2zbklp6xp7rhqzyw6/app.bsky.feed.post/3n3mvo764cs2u",
+    "cid": "bafyreihgr2ajvwypxglmiyfod6usopusgfm5sjjreu2mog5rw6jq6eyzfi",
+    "author": {
+     "did": "did:plc:u2agvzw2zbklp6xp7rhqzyw6",
+     "handle": "hemlockmimosa.bsky.social",
+     "displayName": "Femmelock",
+     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:u2agvzw2zbklp6xp7rhqzyw6/bafkreidskx6pq4rqhrvxvjrlzv7gp5tdm76ngfhnseh5k2pstyjzs6djfq",
+     "associated": {
+      "chat": {
+       "allowIncoming": "following"
+      },
+      "activitySubscription": {
+       "allowSubscriptions": "followers"
+      }
+     },
+     "labels": [
+      {
+       "src": "did:plc:u2agvzw2zbklp6xp7rhqzyw6",
+       "uri": "at://did:plc:u2agvzw2zbklp6xp7rhqzyw6/app.bsky.actor.profile/self",
+       "cid": "bafyreieslpjtvaw2zw5hycxeqfamk2qfkck2gbkg47443tvn5hquab7zp4",
+       "val": "!no-unauthenticated",
+       "cts": "1970-01-01T00:00:00.000Z"
+      }
+     ],
+     "createdAt": "2023-06-15T17:01:32.170Z"
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "createdAt": "2026-12-01T18:43:50.940Z",
+     "embed": {
+      "$type": "app.bsky.embed.images",
+      "images": [
+       {
+        "alt": "peggy mad men: oh, shit. it's december 1st?\n\ndon draper mad men: it's tuesday. i don't know.",
+        "aspectRatio": {
+         "height": 537,
+         "width": 540
+        },
+        "image": {
+         "$type": "blob",
+         "ref": {
+          "$link": "bafkreibaqjvhblxvcwcuo4ucyjj334m3thkd3wtqdqnhgomb4eaiygohem"
+         },
+         "mimeType": "image/jpeg",
+         "size": 209649
+        }
+       }
+      ]
+     },
+     "langs": [
+      "en"
+     ],
+     "text": "can't repost this again until 2037"
+    },
+    "embed": {
+     "images": [
+      {
+       "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u2agvzw2zbklp6xp7rhqzyw6/bafkreibaqjvhblxvcwcuo4ucyjj334m3thkd3wtqdqnhgomb4eaiygohem",
+       "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:u2agvzw2zbklp6xp7rhqzyw6/bafkreibaqjvhblxvcwcuo4ucyjj334m3thkd3wtqdqnhgomb4eaiygohem",
+       "alt": "peggy mad men: oh, shit. it's december 1st?\n\ndon draper mad men: it's tuesday. i don't know.",
+       "aspectRatio": {
+        "height": 537,
+        "width": 540
+       }
+      }
+     ],
+     "$type": "app.bsky.embed.images#view"
+    },
+    "bookmarkCount": 536,
+    "replyCount": 87,
+    "repostCount": 8510,
+    "likeCount": 24997,
+    "quoteCount": 72,
+    "indexedAt": "2026-12-01T18:43:51.551Z",
+    "labels": []
+   },
+   "reason": {
+    "by": {
+     "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+     "handle": "bsky.app",
+     "displayName": "Bluesky",
+     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka",
+     "associated": {
+      "chat": {
+       "allowIncoming": "none"
+      },
+      "activitySubscription": {
+       "allowSubscriptions": "followers"
+      }
+     },
+     "labels": [],
+     "createdAt": "2023-04-12T04:53:57.057Z",
+     "verification": {
+      "verifications": [],
+      "verifiedStatus": "none",
+      "trustedVerifierStatus": "valid"
+     },
+     "status": {
+      "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.actor.status/self",
+      "cid": "bafyreihkojqw7p22odgjcbzjh5sh4vrntow24sd4nvntpqnddrd5pqma44",
+      "record": {
+       "$type": "app.bsky.actor.status",
+       "createdAt": "2026-10-20T16:00:37.680Z",
+       "durationMinutes": 60,
+       "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+         "$type": "app.bsky.embed.external#external",
+         "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+         "thumb": {
+          "$type": "blob",
+          "ref": {
+           "$link": "bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+          },
+          "mimeType": "image/jpeg",
+          "size": 195438
+         },
+         "title": "e.w. niedermeyer is live on Streamplace",
+         "uri": "https://stream.place/niedermeyer.online"
+        }
+       },
+       "status": "app.bsky.actor.status#live"
+      },
+      "status": "app.bsky.actor.status#live",
+      "embed": {
+       "external": {
+        "uri": "https://stream.place/niedermeyer.online",
+        "title": "e.w. niedermeyer is live on Streamplace",
+        "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+       },
+       "$type": "app.bsky.embed.external#view"
+      },
+      "labels": [],
+      "expiresAt": "2026-10-20T17:00:37.680Z",
+      "isActive": false
+     }
+    },
+    "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.repost/3n3mwj3yafb2l",
+    "cid": "bafyreiavkzf6eh7mtltr4ttpphynfqkyiik6cah65sydk4wn5q5umqqlbq",
+    "indexedAt": "2026-12-01T18:58:53.653Z",
+    "$type": "app.bsky.feed.defs#reasonRepost"
+   }
+  },
+  {
+   "post": {
+    "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.post/3n3fbpqxoj227",
+    "cid": "bafyreidnn4x4zb2egxstpgwha4bfu2232mvq5ixygsevt4bvosvzynrsvu",
+    "author": {
+     "did": "did:plc:z72i7hdynmk6r22z27h6tvur",
+     "handle": "bsky.app",
+     "displayName": "Bluesky",
+     "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreihwihm6kpd6zuwhhlro75p5qks5qtrcu55jp3gddbfjsieiv7wuka",
+     "associated": {
+      "chat": {
+       "allowIncoming": "none"
+      },
+      "activitySubscription": {
+       "allowSubscriptions": "followers"
+      }
+     },
+     "labels": [],
+     "createdAt": "2023-04-12T04:53:57.057Z",
+     "verification": {
+      "verifications": [],
+      "verifiedStatus": "none",
+      "trustedVerifierStatus": "valid"
+     },
+     "status": {
+      "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.actor.status/self",
+      "cid": "bafyreihkojqw7p22odgjcbzjh5sh4vrntow24sd4nvntpqnddrd5pqma44",
+      "record": {
+       "$type": "app.bsky.actor.status",
+       "createdAt": "2026-10-20T16:00:37.680Z",
+       "durationMinutes": 60,
+       "embed": {
+        "$type": "app.bsky.embed.external",
+        "external": {
+         "$type": "app.bsky.embed.external#external",
+         "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+         "thumb": {
+          "$type": "blob",
+          "ref": {
+           "$link": "bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+          },
+          "mimeType": "image/jpeg",
+          "size": 195438
+         },
+         "title": "e.w. niedermeyer is live on Streamplace",
+         "uri": "https://stream.place/niedermeyer.online"
+        }
+       },
+       "status": "app.bsky.actor.status#live"
+      },
+      "status": "app.bsky.actor.status#live",
+      "embed": {
+       "external": {
+        "uri": "https://stream.place/niedermeyer.online",
+        "title": "e.w. niedermeyer is live on Streamplace",
+        "description": "Elon Take The Wheel Livestream: Alex Gibney, Director of \"MUSK\"",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z72i7hdynmk6r22z27h6tvur/bafkreifbiu2m3dnnhmzq4dk6u4227p3xuq3zzqhhzvibhuojnz6unengny"
+       },
+       "$type": "app.bsky.embed.external#view"
+      },
+      "labels": [],
+      "expiresAt": "2026-10-20T17:00:37.680Z",
+      "isActive": false
+     }
+    },
+    "record": {
+     "$type": "app.bsky.feed.post",
+     "createdAt": "2026-11-28T17:58:10.156Z",
+     "embed": {
+      "$type": "app.bsky.embed.record",
+      "record": {
+       "cid": "bafyreife3kjivaoiu5wt7ul46aedmjug6oyslnnu2wr5ac7oeuwxbvxqbe",
+       "uri": "at://did:plc:epihigio3d7un7u3gpqiy5gv/app.bsky.feed.post/3n3fbkrxm5k2t"
+      }
+     },
+     "langs": [
+      "en"
+     ],
+     "text": "That's just science 👇"
+    },
+    "embed": {
+     "record": {
+      "uri": "at://did:plc:epihigio3d7un7u3gpqiy5gv/app.bsky.feed.post/3n3fbkrxm5k2t",
+      "cid": "bafyreife3kjivaoiu5wt7ul46aedmjug6oyslnnu2wr5ac7oeuwxbvxqbe",
+      "author": {
+       "did": "did:plc:epihigio3d7un7u3gpqiy5gv",
+       "handle": "drandrewthaler.bsky.social",
+       "displayName": "Andrew D Thaler",
+       "pronouns": "he/him",
+       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:epihigio3d7un7u3gpqiy5gv/bafkreicf23i6lgd5a2mb6bexvat2la6tbrpsekjxa72ymdmpos3cjh4ofy",
+       "associated": {
+        "chat": {
+         "allowIncoming": "following"
+        },
+        "activitySubscription": {
+         "allowSubscriptions": "followers"
+        }
+       },
+       "labels": [],
+       "createdAt": "2023-05-02T19:06:50.480Z",
+       "verification": {
+        "verifications": [
+         {
+          "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+          "issuerDisplayName": "Bluesky",
+          "issuerHandle": "bsky.app",
+          "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3ms76io4si72q",
+          "isValid": true,
+          "createdAt": "2026-08-03T18:57:47.701Z"
+         }
+        ],
+        "verifiedStatus": "valid",
+        "trustedVerifierStatus": "none"
+       }
+      },
+      "value": {
+       "$type": "app.bsky.feed.post",
+       "createdAt": "2026-11-28T17:55:23.430Z",
+       "embed": {
+        "$type": "app.bsky.embed.record",
+        "record": {
+         "cid": "bafyreien5msrv6y7amljhykjgw7hvpb47f4yu5jssovizpyre66m2xoeby",
+         "uri": "at://did:plc:uc2yqahntlmpbxxxbnokjoog/app.bsky.feed.post/3n3fag7ierc2r"
+        }
+       },
+       "langs": [
+        "en"
+       ],
+       "text": "Bluesky now travelling faster than shockwaves. \n\nI know we make The Juice jokes too much, but the first time it became clear that Twitter was a thing was the 2011 DC quake when the tweets hit faster than the quake."
+      },
+      "labels": [],
+      "likeCount": 368,
+      "replyCount": 1,
+      "repostCount": 56,
+      "quoteCount": 4,
+      "indexedAt": "2026-11-28T17:55:23.146Z",
+      "embeds": [
+       {
+        "record": {
+         "uri": "at://did:plc:uc2yqahntlmpbxxxbnokjoog/app.bsky.feed.post/3n3fag7ierc2r",
+         "cid": "bafyreien5msrv6y7amljhykjgw7hvpb47f4yu5jssovizpyre66m2xoeby",
+         "author": {
+          "did": "did:plc:uc2yqahntlmpbxxxbnokjoog",
+          "handle": "celestelabedz.bsky.social",
+          "displayName": "Celeste Labedz",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:uc2yqahntlmpbxxxbnokjoog/bafkreigmrhg6vf46kpoetukdfq4cykxs3wipczrclz5jbo3y5rlxc6oizy",
+          "associated": {
+           "chat": {
+            "allowIncoming": "following"
+           },
+           "activitySubscription": {
+            "allowSubscriptions": "followers"
+           }
+          },
+          "labels": [],
+          "createdAt": "2023-05-02T17:06:01.898Z"
+         },
+         "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-11-28T17:34:56.098Z",
+          "embed": {
+           "$type": "app.bsky.embed.record",
+           "record": {
+            "cid": "bafyreiagsbulo2bmyg3ws77ezm3zhbqyndnqwibdqmjpzpkw5iuzx2om5a",
+            "uri": "at://did:plc:555c53zqgqs55yh6gvttf5uv/app.bsky.feed.post/3n3fa7dmq5c2w"
+           }
+          },
+          "langs": [
+           "en"
+          ],
+          "text": "I saw this post before receiving my USGS ENS text message.\n\nBluesky has the juice."
+         },
+         "labels": [],
+         "likeCount": 406,
+         "replyCount": 9,
+         "repostCount": 36,
+         "quoteCount": 3,
+         "opThreadPostIndex": 1,
+         "opThreadPostCount": 2,
+         "indexedAt": "2026-11-28T17:34:56.442Z",
+         "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+       }
+      ],
+      "$type": "app.bsky.embed.record#viewRecord"
+     },
+     "$type": "app.bsky.embed.record#view"
+    },
+    "bookmarkCount": 47,
+    "replyCount": 38,
+    "repostCount": 517,
+    "likeCount": 8015,
+    "quoteCount": 6,
+    "indexedAt": "2026-11-28T17:58:10.343Z",
+    "labels": []
+   }
+  }
+ ]
+}

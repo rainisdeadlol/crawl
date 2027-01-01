@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-27",
+  "comparison": "dev install (C .so accelerators present) vs wheel install (pure-Python fallbacks)",
+  "url_bytes": {
+    "thin": 113,
+    "large": 307872
+  },
+  "reps": {
+    "thin": 30,
+    "large": 15
+  },
+  "rounds_interleaved": 3,
+  "dev": [
+    {
+      "thin_ms": 6.45,
+      "large_ms": 778.41
+    },
+    {
+      "thin_ms": 6.49,
+      "large_ms": 805.48
+    },
+    {
+      "thin_ms": 6.35,
+      "large_ms": 821.41
+    }
+  ],
+  "wheel": [
+    {
+      "thin_ms": 6.5,
+      "large_ms": 810.35
+    },
+    {
+      "thin_ms": 6.28,
+      "large_ms": 825.37
+    },
+    {
+      "thin_ms": 6.3,
+      "large_ms": 842.75
+    }
+  ],
+  "median": {
+    "dev_thin_ms": 6.45,
+    "wheel_thin_ms": 6.3,
+    "dev_large_ms": 805.48,
+    "wheel_large_ms": 825.37
+  },
+  "large_delta_pct": 2.5
+}

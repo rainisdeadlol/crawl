@@ -1,0 +1,35 @@
+{
+  "label": "20261231-wcxb-clean-test",
+  "dataset": "WCXB-test",
+  "subset": "clean-372",
+  "date": "2026-12-31",
+  "description": "Shipped engine on the 372 sealed test pages whose HTML does not appear in dev (139 of 511 content-identical pages excluded, sha256). Scored by the dataset's unmodified evaluate.py (sha256 ae4ad6299e190177fbb04a7c1190077fc6086b3fa0f31fb37a6538a5e979c559). Scorer: bench/wcxb_clean_test.py.",
+  "command": "python bench/wcxb_clean_test.py  # evaluate.py --split test --results <json> --per-type",
+  "pages": {"test_total": 511, "overlap_with_dev": 139, "clean": 372, "pages_failed": 0},
+  "text": {
+    "f1": 0.8619,
+    "precision": 0.8601,
+    "recall": 0.9000,
+    "with_snippets_pct": 86.0,
+    "without_snippets_pct": 24.8,
+    "per_type": {
+      "article": {"n": 178, "f1": 0.934, "precision": 0.912, "recall": 0.974},
+      "forum": {"n": 50, "f1": 0.807, "precision": 0.828, "recall": 0.839},
+      "product": {"n": 2, "f1": 0.490, "precision": 0.480, "recall": 0.500},
+      "collection": {"n": 9, "f1": 0.653, "precision": 0.681, "recall": 0.680},
+      "listing": {"n": 37, "f1": 0.741, "precision": 0.715, "recall": 0.853},
+      "documentation": {"n": 40, "f1": 0.918, "precision": 0.932, "recall": 0.926},
+      "service": {"n": 56, "f1": 0.770, "precision": 0.809, "recall": 0.780}
+    }
+  },
+  "markdown": "not scorable: the test split publishes no markdown ground truth (GT keys: main_content, with, without)",
+  "historical_full_511": {
+    "note": "carry the dev/test overlap; kept for the record only",
+    "with_rs_lane_2026-12-07": 0.9037,
+    "shipped_2026-12-07": 0.8497,
+    "author_rs_trafilatura_full_511": 0.903
+  },
+  "extraction": "crawl.adapters.extract.TrafilaturaExtractPort on crawl.pipeline._extract_body(body), url from GT",
+  "tool": "evaluate.py (unmodified, sha256 verified)",
+  "thermal": "quality metric, not latency: unaffected by the EC-clamped machine"
+}

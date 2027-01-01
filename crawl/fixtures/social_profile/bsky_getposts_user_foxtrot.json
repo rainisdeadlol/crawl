@@ -1,0 +1,37 @@
+{
+ "posts": [
+  {
+   "uri": "at://did:plc:2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z",
+   "cid": "bafyreiggejg4ad4fsuzvyqbyv6nc6vo7qesmeo5nenixlpgb3p3n3olfua",
+   "author": {
+    "did": "did:plc:2jas2nlgpaygmujrjamoftj7",
+    "handle": "pleasebegneiss.bsky.social",
+    "displayName": "slate",
+    "pronouns": "he/him",
+    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2jas2nlgpaygmujrjamoftj7/bafkreiajfc2urkuobgnoxnnxoipgfzzjwwhpec56dzvjktzx76ohkrtnmi",
+    "associated": {
+     "activitySubscription": {
+      "allowSubscriptions": "followers"
+     }
+    },
+    "labels": [],
+    "createdAt": "2023-04-28T01:20:59.722Z"
+   },
+   "record": {
+    "$type": "app.bsky.feed.post",
+    "createdAt": "2026-12-03T02:45:13.470Z",
+    "langs": [
+     "en"
+    ],
+    "text": "soldier: what are you writing in?\n\ncolonel: my jolonel"
+   },
+   "bookmarkCount": 951,
+   "replyCount": 152,
+   "repostCount": 6043,
+   "likeCount": 25328,
+   "quoteCount": 148,
+   "indexedAt": "2026-12-03T02:45:14.545Z",
+   "labels": []
+  }
+ ]
+}

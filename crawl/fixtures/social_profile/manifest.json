@@ -1,0 +1,277 @@
+{
+  "codeberg_user_bravo_chrome": {
+    "body_len": 34,
+    "endpoint": "https://codeberg.org/api/v1/users/user_bravo",
+    "file": "codeberg_user_bravo_chrome.txt",
+    "final_url": "https://codeberg.org/api/v1/users/user_bravo",
+    "headers": {
+      "ratelimit": "\"baseline\";r=1996;t=600",
+      "ratelimit-policy": "\"baseline\";q=2000;w=600"
+    },
+    "latency_ms": 274.9,
+    "recorded_at": "2026-12-05T17:59:05+00:00",
+    "status": 403
+  },
+  "codeberg_user_bravo_ff": {
+    "body_len": 764,
+    "endpoint": "https://codeberg.org/api/v1/users/user_bravo",
+    "file": "codeberg_user_bravo_ff.json",
+    "final_url": "https://codeberg.org/api/v1/users/user_bravo",
+    "headers": {
+      "ratelimit": "\"baseline\";r=1997;t=600",
+      "ratelimit-policy": "\"baseline\";q=2000;w=600"
+    },
+    "latency_ms": 281.8,
+    "recorded_at": "2026-12-05T17:59:03+00:00",
+    "status": 200
+  },
+  "github_rate_limit": {
+    "body_len": 424,
+    "endpoint": "https://api.github.com/rate_limit",
+    "file": "github_rate_limit.json",
+    "final_url": "https://api.github.com/rate_limit",
+    "headers": {
+      "x-ratelimit-limit": "60",
+      "x-ratelimit-remaining": "52",
+      "x-ratelimit-reset": "1796494058"
+    },
+    "latency_ms": 65.3,
+    "recorded_at": "2026-12-05T17:59:01+00:00",
+    "status": 200
+  },
+  "github_user-india": {
+    "body_len": 1358,
+    "endpoint": "https://api.github.com/users/user-india",
+    "file": "github_user-india.json",
+    "final_url": "https://api.github.com/users/user-india",
+    "headers": {
+      "etag": "W/\"9a3887a3ad01c2ac2adacf19c1a614e07636e5784097958052bcbddebb8cc285\"",
+      "x-ratelimit-limit": "60",
+      "x-ratelimit-remaining": "52",
+      "x-ratelimit-reset": "1796494058"
+    },
+    "latency_ms": 323.8,
+    "recorded_at": "2026-12-05T17:59:00+00:00",
+    "status": 200
+  },
+  "gitlab_users_search": {
+    "body_len": 242,
+    "endpoint": "https://gitlab.com/api/v4/users?username=gitlab",
+    "file": "gitlab_users_search.json",
+    "final_url": "https://gitlab.com/api/v4/users?username=gitlab",
+    "headers": {
+      "etag": "W/\"4be5cdae22478889cd950ccf8bc303b2\"",
+      "link": "<https://gitlab.com/api/v4/users?active=false&admins=false&auditors=false&blocked=false&exclude_active=false&exclude_external=false&exclude_humans=false&exclude_internal=false&external=false&humans=false&order_by=id&page=1&per_page=20&skip_ldap=false&sort=desc&username=gitlab&with_custom_attributes=false&without_project_bots=false&without_projects=false>; rel=\"first\", <https://gitlab.com/api/v4/users?active=false&admins=false&auditors=false&blocked=false&exclude_active=false&exclude_external=false&exclude_humans=false&exclude_internal=false&external=false&humans=false&order_by=id&page=1&per_page=20&skip_ldap=false&sort=desc&username=gitlab&with_custom_attributes=false&without_project_bots=false&without_projects=false>; rel=\"last\""
+    },
+    "latency_ms": 378.5,
+    "recorded_at": "2026-12-05T17:59:07+00:00",
+    "status": 200
+  },
+  "ig_profile_user_juliet_island": {
+    "file": "ig_profile_user_juliet_island.html",
+    "recorded_at": "2026-12-05T16:11:32+00:00",
+    "retained": [
+      "og:title/og:description/og:image meta tags",
+      "application/json scripts containing xig_user_by_username"
+    ],
+    "source_bytes": 824282,
+    "source_file": "ig_profile_user_juliet_r2.body.txt"
+  },
+  "tiktok_island_user_charlie": {
+    "file": "tiktok_island_user_charlie.html",
+    "recorded_at": "2026-12-05T16:15:39+00:00",
+    "retained": [
+      "the __UNIVERSAL_DATA_FOR_REHYDRATION__ script, verbatim"
+    ],
+    "source_bytes": 413418,
+    "source_file": "tiktok_rendered.html"
+  },
+  "x_oembed_publish_x": {
+    "file": "x_oembed_publish_x.json",
+    "recorded_at": "2026-12-05T16:11:46+00:00",
+    "source_bytes": 630,
+    "source_file": "x_oembed_publish_x.body.txt"
+  },
+  "x_profile_user_delta_trimmed": {
+    "file": "x_profile_user_delta_trimmed.html",
+    "recorded_at": "2026-12-05T16:08:27+00:00",
+    "retained": [
+      "twitter:* and description meta tags",
+      "tsr script containing the profile object"
+    ],
+    "source_bytes": 179541,
+    "source_file": "x_profile_jack.body.txt"
+  },
+  "x_syndication_user_delta": {
+    "file": "x_syndication_user_delta.json",
+    "recorded_at": "2026-12-05T16:08:25+00:00",
+    "source_bytes": 920,
+    "source_file": "x_syndication_user_delta.body.txt"
+  },
+  "x_syndication_no_token": {
+    "file": "x_syndication_no_token.txt",
+    "recorded_at": "2026-12-05T16:20:15+00:00",
+    "source_bytes": 2,
+    "source_file": "x_syndication_no_token.body.txt"
+  },
+  "bsky_profile_user_echo": {
+    "file": "bsky_profile_user_echo.json",
+    "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=user_echo.com",
+    "status": 200,
+    "source_file": "bluesky_deep.json",
+    "source_bytes": 1472,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "profile object, verbatim"
+    ]
+  },
+  "bsky_feed_bskyapp_p1": {
+    "file": "bsky_feed_bskyapp_p1.json",
+    "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=bsky.app&limit=25",
+    "status": 200,
+    "source_file": "bluesky_deep.json",
+    "source_bytes": 111071,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "cursor",
+      "first 3 of 25 feed views"
+    ]
+  },
+  "bsky_thread_user_foxtrot": {
+    "file": "bsky_thread_user_foxtrot.json",
+    "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A//did%3Aplc%3A2jas2nlgpaygmujrjamoftj7/app.bsky.feed.post/user_foxtrotv5twc2z&depth=10",
+    "status": 200,
+    "source_file": "bluesky_deep.json",
+    "source_bytes": 369102,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "root node with first 2 of 147 replies (first reply keeps its 1 nested reply)"
+    ]
+  },
+  "bsky_getposts_user_foxtrot": {
+    "file": "bsky_getposts_user_foxtrot.json",
+    "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPosts?uris=at%3A%2F%2Fdid%3Aplc%3A2jas2nlgpaygmujrjamoftj7%2Fapp.bsky.feed.post%2Fuser_foxtrotv5twc2z",
+    "status": 200,
+    "source_file": "bsky_getposts_raw.json",
+    "source_bytes": 860,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "posts[0], verbatim"
+    ]
+  },
+  "masto_lookup_user_alpha": {
+    "file": "masto_lookup_user_alpha.json",
+    "endpoint": "https://mastodon.social/api/v1/accounts/lookup?acct=Gargron",
+    "status": 200,
+    "source_file": "mastodon_raw.json",
+    "source_bytes": 2085,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "account object, verbatim"
+    ]
+  },
+  "masto_statuses_user_alpha": {
+    "file": "masto_statuses_user_alpha.json",
+    "endpoint": "https://mastodon.social/api/v1/accounts/1/statuses?limit=5&exclude_replies=false&exclude_reblogs=false",
+    "status": 200,
+    "source_file": "mastodon_raw.json",
+    "source_bytes": 34642,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "first 2 of 5 statuses"
+    ]
+  },
+  "masto_followers_user_alpha": {
+    "file": "masto_followers_user_alpha.json",
+    "endpoint": "https://mastodon.social/api/v1/accounts/1/followers?limit=5",
+    "status": 200,
+    "source_file": "mastodon_raw.json",
+    "source_bytes": 6695,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "first 2 of 5 accounts"
+    ]
+  },
+  "masto_following_user_alpha": {
+    "file": "masto_following_user_alpha.json",
+    "endpoint": "https://mastodon.social/api/v1/accounts/1/following?limit=5",
+    "status": 200,
+    "source_file": "mastodon_raw.json",
+    "source_bytes": 13849,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "first 2 of 5 accounts"
+    ]
+  },
+  "masto_trends_tags": {
+    "file": "masto_trends_tags.json",
+    "endpoint": "https://mastodon.social/api/v1/trends/tags?limit=5",
+    "status": 200,
+    "source_file": "mastodon_raw.json",
+    "source_bytes": 2198,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "5 tags, verbatim"
+    ]
+  },
+  "masto_context_1177342466": {
+    "file": "masto_context_1177342466.json",
+    "endpoint": "https://mastodon.social/api/v1/statuses/117734246658154555/context",
+    "status": 200,
+    "source_file": "masto_tg_raw.json",
+    "source_bytes": 259813,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "ancestors",
+      "first 3 of 53 descendants"
+    ]
+  },
+  "masto_lookup_user_golf_hachyderm": {
+    "file": "masto_lookup_user_golf_hachyderm.json",
+    "endpoint": "https://hachyderm.io/api/v1/accounts/lookup?acct=user_golf",
+    "status": 200,
+    "source_file": "masto_tg_raw.json",
+    "source_bytes": 923,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "account object, verbatim (suspended)"
+    ]
+  },
+  "telegram_user_hotel_p1": {
+    "file": "telegram_user_hotel_p1.html",
+    "endpoint": "https://t.me/s/user_hotel",
+    "status": 200,
+    "source_file": "telegram_user_hotel.html",
+    "source_bytes": 119793,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "channel header",
+      "first 3 of 20 message blocks"
+    ]
+  },
+  "telegram_user_hotel_p2": {
+    "file": "telegram_user_hotel_p2.html",
+    "endpoint": "https://t.me/s/user_hotel?before=559",
+    "status": 200,
+    "source_file": "live fetch during fixture build",
+    "source_bytes": 148925,
+    "recorded_at": "2026-12-05T18:33:25+00:00",
+    "ua": "rnet Chrome131, no auth (S5 lane)",
+    "retained": [
+      "channel header",
+      "first 3 of 20 message blocks"
+    ]
+  }
+}

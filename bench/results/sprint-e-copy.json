@@ -1,0 +1,88 @@
+{
+ "kind": "copy",
+ "pages": 8,
+ "total_calls": 405,
+ "total_ms": 35.4,
+ "sites": [
+  {
+   "site": "baseline.py:309:block_text",
+   "kind": "copy",
+   "type": "HtmlElement",
+   "calls": 177,
+   "total_ms": 0.59,
+   "mean_us": 3.3
+  },
+  {
+   "site": "xml.py:904:xmltotxt",
+   "kind": "deepcopy",
+   "type": "_Element",
+   "calls": 64,
+   "total_ms": 4.15,
+   "mean_us": 64.8
+  },
+  {
+   "site": "main_extractor.py:251:handle_code_blocks",
+   "kind": "deepcopy",
+   "type": "HtmlElement",
+   "calls": 61,
+   "total_ms": 0.44,
+   "mean_us": 7.2
+  },
+  {
+   "site": "main_extractor.py:88:handle_titles",
+   "kind": "deepcopy",
+   "type": "HtmlElement",
+   "calls": 38,
+   "total_ms": 0.32,
+   "mean_us": 8.4
+  },
+  {
+   "site": "core.py:148:_prepare_tree",
+   "kind": "copy",
+   "type": "HtmlElement",
+   "calls": 16,
+   "total_ms": 10.96,
+   "mean_us": 685.1
+  },
+  {
+   "site": "main_extractor.py:786:extract_content",
+   "kind": "deepcopy",
+   "type": "HtmlElement",
+   "calls": 16,
+   "total_ms": 3.33,
+   "mean_us": 208.1
+  },
+  {
+   "site": "external.py:96:compare_extraction",
+   "kind": "copy",
+   "type": "HtmlElement",
+   "calls": 16,
+   "total_ms": 9.76,
+   "mean_us": 610.2
+  },
+  {
+   "site": "core.py:442:bare_extraction",
+   "kind": "copy",
+   "type": "Extractor",
+   "calls": 8,
+   "total_ms": 0.19,
+   "mean_us": 24.0
+  },
+  {
+   "site": "core.py:894:find_date",
+   "kind": "deepcopy",
+   "type": "HtmlElement",
+   "calls": 6,
+   "total_ms": 3.17,
+   "mean_us": 528.1
+  },
+  {
+   "site": "metadata.py:455:extract_author",
+   "kind": "deepcopy",
+   "type": "HtmlElement",
+   "calls": 3,
+   "total_ms": 2.5,
+   "mean_us": 832.3
+  }
+ ]
+}

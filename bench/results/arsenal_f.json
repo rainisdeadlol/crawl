@@ -1,0 +1,30 @@
+{
+  "label": "arsenal_f_step_change",
+  "date": "2026-12-16",
+  "machine_note": "fresh medians this box; ratios are the defensible numbers",
+  "probes": {
+    "fixture": "bench.perf.LARGE generated in-process (140,998 bytes)",
+    "lxml_parse_us": 605.4,
+    "lxml_deepcopy_us": 225.1,
+    "reparse_us": 594.4,
+    "pass1_bare_links_false_us": 33350,
+    "pass2_bare_links_true_us": 32950,
+    "gzip_decompress_141KB_us": 103.8,
+    "bytes_object_copy_us": 0.2,
+    "xbtl_strip_141KB_normal_page_noop": true,
+    "xbtl_strip_synthetic_500blocks_ms": 15.1,
+    "xbtl_strip_synthetic_2000blocks_ms": 11.1,
+    "xbtl_strip_synthetic_6000blocks_ms": 17.3,
+    "xbtl_strip_real_sec_per_call_ms": 62.9,
+    "xbtl_strip_real_sec_two_calls_ms": 126,
+    "xbtl_strip_real_sec_source": "adapters/extract.py strip-pass note (2026-12-16 measurement)"
+  },
+  "derived": {
+    "shareable_parse_between_two_passes_us": 380.3,
+    "strip_shareable_work_saved_xbtl_only": "one regex pass over the page, 0 on normal pages, 11-17 ms synthetic / 62.9 ms real per call",
+    "one_pass_links_true_tree_text_identity": "1/24 real pages (bench sprint C)",
+    "one_pass_links_false_tree_markdown_identity": "0/24 real pages (bench sprint C)",
+    "posthoc_refs_removal_max_text_identity": "6/24 (bench sprint C)",
+    "contract_renegotiation_pair_speedup": "2.45x (661 vs 1620 ms / 24 pages)"
+  }
+}

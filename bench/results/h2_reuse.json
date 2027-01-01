@@ -1,0 +1,26 @@
+[
+ {
+  "batches_ms": [
+   40.7,
+   11.3,
+   12.1
+  ],
+  "max_concurrent_tcp": 10
+ },
+ {
+  "batches_ms": [
+   33.3,
+   12.4,
+   10.6
+  ],
+  "max_concurrent_tcp": 10
+ },
+ {
+  "batches_ms": [
+   33.7,
+   11.7,
+   11.1
+  ],
+  "max_concurrent_tcp": 10
+ }
+]

@@ -1,0 +1,28 @@
+.tools/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.collect
+.collected.txt
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+
+# build output
+dist/
+
+# jj op-log: local VCS metadata, never commit
+.jj/
+
+# C accelerator build artifacts (source is tracked; build command in its header)
+crawl/_internal/*.so
+crawl/_internal/build-scratch/
+bench/.bench.lock
+bench/results/profile-*.json
+bench/war/*.log
+
+# eval harness run artifacts (reproducible via eval/runner.py; never ship run logs)
+eval/results/
+eval/research/scrape-evals-artifacts/

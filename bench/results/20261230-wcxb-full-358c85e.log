@@ -1,0 +1,32 @@
+  extracted 50/1497
+  extracted 100/1497
+  extracted 150/1497
+  extracted 200/1497
+  extracted 250/1497
+  extracted 300/1497
+  extracted 350/1497
+  extracted 400/1497
+  extracted 450/1497
+  extracted 500/1497
+  extracted 550/1497
+  extracted 600/1497
+  extracted 650/1497
+  extracted 700/1497
+  extracted 750/1497
+  extracted 800/1497
+  extracted 850/1497
+  extracted 900/1497
+  extracted 950/1497
+  extracted 1000/1497
+  extracted 1050/1497
+  extracted 1100/1497
+  extracted 1150/1497
+  extracted 1200/1497
+  extracted 1250/1497
+  extracted 1300/1497
+  extracted 1350/1497
+  extracted 1400/1497
+  extracted 1450/1497
+RECORDED quality_wcxb: 24 rows -> <scratch>/bench/comprehensive/RAW/quality_wcxb/20261230-180029.json
+quality_wcxb text F1=0.8112 markdown F1=0.8049 n=1497 dataset=WCXB-dev subset=dev-1497
+EXIT=0

@@ -1,0 +1,20 @@
+{
+ "name": "smoke-is-challenge",
+ "corpus_size": 8,
+ "identical": true,
+ "mismatches": [],
+ "old_median_ms": 1.498,
+ "new_median_ms": 1.445,
+ "speedup": 1.04,
+ "digests": {
+  "0496.html": "60a33e6cf5151f2d",
+  "4411.html": "60a33e6cf5151f2d",
+  "4250.html": "60a33e6cf5151f2d",
+  "0272.html": "60a33e6cf5151f2d",
+  "2235.html": "60a33e6cf5151f2d",
+  "4446.html": "60a33e6cf5151f2d",
+  "4036.html": "60a33e6cf5151f2d",
+  "4518.html": "60a33e6cf5151f2d"
+ },
+ "wall_s": 0.2
+}

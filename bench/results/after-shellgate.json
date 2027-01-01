@@ -1,0 +1,141 @@
+{
+ "label": "after-shellgate",
+ "rows": [
+  {
+   "category": "import",
+   "config": "crawl.pipeline, fresh process",
+   "median_ms": 898.8,
+   "p95_ms": 898.8,
+   "n": 3
+  },
+  {
+   "category": "single",
+   "config": "small",
+   "median_ms": 18.3,
+   "p95_ms": 23.6,
+   "n": 7,
+   "throughput_pps": 54.6,
+   "quality": {
+    "chars": 301,
+    "sha": "a606bca2ce3f",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "single",
+   "config": "medium",
+   "median_ms": 59.0,
+   "p95_ms": 59.8,
+   "n": 7,
+   "throughput_pps": 16.9,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "single",
+   "config": "large",
+   "median_ms": 616.2,
+   "p95_ms": 640.5,
+   "n": 7,
+   "throughput_pps": 1.6,
+   "quality": {
+    "chars": 2108,
+    "sha": "c0c7d597f616",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "js",
+   "config": "cold browser",
+   "median_ms": 4783.8,
+   "p95_ms": null,
+   "n": 1,
+   "quality": {
+    "chars": 152,
+    "sha": "ef2b0d686443",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "js",
+   "config": "warm render",
+   "median_ms": 1502.0,
+   "p95_ms": 1717.2,
+   "n": 7
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=1",
+   "median_ms": 1793.0,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 2.2,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=2",
+   "median_ms": 741.2,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 10.8,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=4",
+   "median_ms": 1067.7,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 15.0,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=8",
+   "median_ms": 1484.5,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 21.6,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "warm",
+   "config": "sequential medium",
+   "median_ms": 79.4,
+   "p95_ms": 82.1,
+   "n": 10,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "cold-start",
+   "config": "CLI, fresh process",
+   "median_ms": 1436.4,
+   "p95_ms": 1464.2,
+   "n": 4,
+   "quality": {
+    "chars": 301,
+    "status": "ok"
+   }
+  }
+ ]
+}

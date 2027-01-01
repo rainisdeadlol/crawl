@@ -1,0 +1,254 @@
+{
+  "stage1_cli_config": {
+    "argparse_parse_args_9args": 35.097,
+    "appconfig_load_no_file": 149.55,
+    "appconfig_load_with_toml": 200.886,
+    "env_flag_call": 0.886,
+    "env_get_call": 0.863,
+    "env_get_x6_per_record": 4.649
+  },
+  "stage2_url_norm": {
+    "normalize_single_url": 11.621,
+    "normalize_6_urls": 49.298,
+    "is_public_host_resolve_false": 3.974,
+    "is_public_url": 455.579,
+    "discovery_allowed_no_rules": 1.8,
+    "discovery_allowed_with_rules": 1.927,
+    "crawlrequest_ctor": 7.036
+  },
+  "stage3_dns": {
+    "dns_hit_per_call": 0.329,
+    "dns_hit_no_list_copy": 0.264,
+    "dns_miss_with_mocked_gai": 0.749,
+    "dns_real_getaddrinfo_warm": 360.495
+  },
+  "stage5_attr_calls": {
+    "port_construct": 0.152,
+    "per_record_dispatch_chain": 13.877,
+    "env_chain_per_record": 2.977,
+    "dataclass_replace": 2.862,
+    "log_disabled_none_handler": 12.112,
+    "log_disabled_null_handler": 6.451,
+    "log_enabled_null_handler": 5.768,
+    "is_challenge_141KB": 1130.526,
+    "is_challenge_5.6MB": 290.327,
+    "js_shell_scan_141KB": 220.789
+  },
+  "stage7_markdown_double": {
+    "extraction_html_calls_per_record": 2,
+    "extraction_html_input_lens": [
+      140981,
+      140981
+    ],
+    "extraction_html_141KB": 9.803,
+    "extraction_html_4.5MB_xbrl": 71625.565,
+    "render_markdown_141KB": 43316.379
+  },
+  "stage8_cprofile": {
+    "crawl_wall_s": 0.272,
+    "status": "ok",
+    "text_chars": 2108,
+    "top20_non_trafilatura_core": [
+      {
+        "rank": 1,
+        "name": "structured_blocks.py:_prose_texts",
+        "file": "~/crawl/crawl/_internal/structured_blocks.py",
+        "line": 184,
+        "tottime_s": 0.0346,
+        "cumtime_s": 0.0507,
+        "calls": 3,
+        "primitive": 3
+      },
+      {
+        "rank": 2,
+        "name": "link_density_accel.py:link_density_c",
+        "file": "~/crawl/crawl/_internal/link_density_accel.py",
+        "line": 36,
+        "tottime_s": 0.0144,
+        "cumtime_s": 0.0167,
+        "calls": 3600,
+        "primitive": 3600
+      },
+      {
+        "rank": 3,
+        "name": "flaresolverr.py:<genexpr>",
+        "file": "~/crawl/crawl/adapters/flaresolverr.py",
+        "line": 72,
+        "tottime_s": 0.0128,
+        "cumtime_s": 0.0128,
+        "calls": 252,
+        "primitive": 252
+      },
+      {
+        "rank": 4,
+        "name": "~:<method 'findall' of 're.Pattern' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0106,
+        "cumtime_s": 0.0106,
+        "calls": 5,
+        "primitive": 5
+      },
+      {
+        "rank": 5,
+        "name": "~:<method 'join' of 'str' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0098,
+        "cumtime_s": 0.0115,
+        "calls": 7320,
+        "primitive": 7320
+      },
+      {
+        "rank": 6,
+        "name": "__init__.py:text_content",
+        "file": "~/crawl/.venv/lib/python3.14/site-packages/lxml/html/__init__.py",
+        "line": 396,
+        "tottime_s": 0.0097,
+        "cumtime_s": 0.0097,
+        "calls": 5414,
+        "primitive": 5414
+      },
+      {
+        "rank": 7,
+        "name": "__init__.py:document_fromstring",
+        "file": "~/crawl/.venv/lib/python3.14/site-packages/lxml/html/__init__.py",
+        "line": 737,
+        "tottime_s": 0.0082,
+        "cumtime_s": 0.0083,
+        "calls": 13,
+        "primitive": 13
+      },
+      {
+        "rank": 8,
+        "name": "~:<method 'split' of 'str' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0066,
+        "cumtime_s": 0.0066,
+        "calls": 5441,
+        "primitive": 5441
+      },
+      {
+        "rank": 9,
+        "name": "__init__.py:lookup",
+        "file": "~/crawl/.venv/lib/python3.14/site-packages/lxml/html/__init__.py",
+        "line": 714,
+        "tottime_s": 0.004,
+        "cumtime_s": 0.0066,
+        "calls": 8121,
+        "primitive": 8121
+      },
+      {
+        "rank": 10,
+        "name": "~:<method 'lower' of 'str' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0029,
+        "cumtime_s": 0.0029,
+        "calls": 10248,
+        "primitive": 10248
+      },
+      {
+        "rank": 11,
+        "name": "extractors.py:idiosyncrasies_search",
+        "file": "~/crawl/.venv/lib/python3.14/site-packages/htmldate/extractors.py",
+        "line": 491,
+        "tottime_s": 0.0028,
+        "cumtime_s": 0.0028,
+        "calls": 1,
+        "primitive": 1
+      },
+      {
+        "rank": 12,
+        "name": "~:<method 'search' of 're.Pattern' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0027,
+        "cumtime_s": 0.0027,
+        "calls": 4552,
+        "primitive": 4552
+      },
+      {
+        "rank": 13,
+        "name": "~:<method 'get' of 'dict' objects>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0021,
+        "cumtime_s": 0.0021,
+        "calls": 12693,
+        "primitive": 12693
+      },
+      {
+        "rank": 14,
+        "name": "~:<built-in method builtins.len>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.0021,
+        "cumtime_s": 0.0021,
+        "calls": 16565,
+        "primitive": 16555
+      },
+      {
+        "rank": 15,
+        "name": "~:<built-in method builtins.any>",
+        "file": "~",
+        "line": 0,
+        "tottime_s": 0.002,
+        "cumtime_s": 0.002,
+        "calls": 1802,
+        "primitive": 1802
+      },
+      {
+        "rank": 16,
+        "name": "structured_blocks.py:_make_block",
+        "file": "~/crawl/crawl/_internal/structured_blocks.py",
+        "line": 109,
+        "tottime_s": 0.002,
+        "cumtime_s": 0.012,
+        "calls": 904,
+        "primitive": 904
+      },
+      {
+        "rank": 17,
+        "name": "collapse_c.py:collapse_ascii",
+        "file": "~/crawl/crawl/_internal/collapse_c.py",
+        "line": 86,
+        "tottime_s": 0.002,
+        "cumtime_s": 0.0021,
+        "calls": 1,
+        "primitive": 1
+      },
+      {
+        "rank": 18,
+        "name": "structured_blocks.py:<genexpr>",
+        "file": "~/crawl/crawl/_internal/structured_blocks.py",
+        "line": 199,
+        "tottime_s": 0.0019,
+        "cumtime_s": 0.0019,
+        "calls": 8100,
+        "primitive": 8100
+      },
+      {
+        "rank": 19,
+        "name": "extract.py:_chrome_elements",
+        "file": "~/crawl/crawl/adapters/extract.py",
+        "line": 320,
+        "tottime_s": 0.0018,
+        "cumtime_s": 0.0018,
+        "calls": 2,
+        "primitive": 2
+      },
+      {
+        "rank": 20,
+        "name": "structured_blocks.py:_block_text",
+        "file": "~/crawl/crawl/_internal/structured_blocks.py",
+        "line": 69,
+        "tottime_s": 0.0015,
+        "cumtime_s": 0.0068,
+        "calls": 904,
+        "primitive": 904
+      }
+    ]
+  }
+}

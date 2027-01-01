@@ -1,0 +1,80 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # the supported range is claimed in the README: test all of it, not one
+        python-version: ["3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Sync locked environment
+        run: uv sync --frozen
+      - name: Install chromium for browser tests
+        run: uv run playwright install --with-deps chromium
+      - name: Install patchright chromium
+        # The patchright render-lane tests (group-kill, orphan, stealth) skip
+        # without this binary; skipped is not exercised.
+        run: uv run patchright install chromium
+      - name: Build C accelerators
+        # The .so files are gitignored, so a fresh clone skips their test
+        # suites and the coverage floor fails (the blind review measured
+        # 84.87% in a clean CI replication). Build them here so the full
+        # suite runs, exactly like the developer machines.
+        run: |
+          sudo apt-get update && sudo apt-get install -y clang libutf8proc-dev
+          bash bench/build_c.sh
+      - name: Build artifacts
+        # Arms the licensing artifact gate: without a wheel on disk that
+        # check skips, and the bundling policy would never execute in CI.
+        run: uv build
+      - name: Tests, coverage, lint and import contracts
+        # Hosted runners cannot run the chromium sandbox: the launcher's
+        # documented opt-in keeps the real-browser tests launching here.
+        env:
+          CRAWL_BROWSER_NO_SANDBOX: "1"
+        run: make check
+      - name: The load-sensitive retry test, isolated
+        # Its exact retry-count assertions move with the machine's load (the
+        # honest limit recorded in the commit history): run it alone so the
+        # timing is controlled, instead of quarantining a real test.
+        env:
+          CRAWL_BROWSER_NO_SANDBOX: "1"
+        run: uv run pytest tests/integration/test_transport_retry.py -q
+
+  publish:
+    # Trusted Publishing (PyPI): needs: check is the hard gate - a failed,
+    # skipped, or still-running check means this job never starts. Tag-only,
+    # so publication is always a deliberate act.
+    needs: check
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+      - name: Sync locked environment
+        run: uv sync --frozen
+      - name: Build artifacts
+        run: uv build
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1

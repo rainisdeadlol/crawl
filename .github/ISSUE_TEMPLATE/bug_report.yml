@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a broken extraction, CLI failure, or wrong result.
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: The command you ran and the actual JSON result (url, status, errors).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL or fixture
+      description: A public URL, or a minimal local HTML/PDF fixture that reproduces it.
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Python version, `crawl --version`, and how you installed it.
+    validations:
+      required: true

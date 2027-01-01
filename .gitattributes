@@ -1,0 +1,6 @@
+# Fixtures are test data, not the project's language: keep them out of the
+# GitHub language bar (they are pure HTML and would show ~35% HTML).
+crawl/fixtures/** linguist-vendored
+eval/fixtures/** linguist-vendored
+crawl/_internal/*.c linguist-generated
+bench/comprehensive/fixtures/** linguist-vendored

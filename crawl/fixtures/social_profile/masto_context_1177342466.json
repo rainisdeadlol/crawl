@@ -1,0 +1,317 @@
+{
+ "ancestors": [],
+ "descendants": [
+  {
+   "id": "117734270999915547",
+   "created_at": "2026-12-05T14:53:26.000Z",
+   "in_reply_to_id": "117734246658154555",
+   "in_reply_to_account_id": "108197900008273315",
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.world/users/MichalBryxi/statuses/117734270962929563",
+   "url": "https://mastodon.world/@MichalBryxi/117734270962929563",
+   "replies_count": 1,
+   "reblogs_count": 1,
+   "favourites_count": 9,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@Em0nM4stodon\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Em0nM4stodon</span></a></span> *agrees and gives like 🙃</p>",
+   "reblog": null,
+   "account": {
+    "id": "114449630597550848",
+    "username": "MichalBryxi",
+    "acct": "user2@example.org",
+    "display_name": "Michal Bryxí",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2025-05-04T00:00:00.000Z",
+    "note": "<p>🏃🏻‍♂️ + 🪂 + 🧗‍♂️ + ⛷️ + 🌱</p><p>- Won't lose my time with anti-vaxers.<br>- AI user AND critic.</p>",
+    "url": "https://mastodon.world/@MichalBryxi",
+    "uri": "https://mastodon.world/users/MichalBryxi",
+    "avatar": "https://files.mastodon.social/cache/accounts/avatars/114/449/630/597/550/848/original/c012361e76738913.png",
+    "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/114/449/630/597/550/848/original/c012361e76738913.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/cache/accounts/headers/114/449/630/597/550/848/original/b46e67e5ecacfecc.jpg",
+    "header_static": "https://files.mastodon.social/cache/accounts/headers/114/449/630/597/550/848/original/b46e67e5ecacfecc.jpg",
+    "header_description": "",
+    "followers_count": 884,
+    "following_count": 1361,
+    "statuses_count": 3486,
+    "last_status_at": "2026-12-05",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "fields": [
+     {
+      "name": "Pronouns",
+      "value": "he/him",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [],
+   "mentions": [
+    {
+     "id": "108197900008273315",
+     "username": "Em0nM4stodon",
+     "url": "https://infosec.exchange/@Em0nM4stodon",
+     "acct": "user3@example.org"
+    }
+   ],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117734322123254399",
+   "created_at": "2026-12-05T15:06:25.000Z",
+   "in_reply_to_id": "117734270999915547",
+   "in_reply_to_account_id": "114449630597550848",
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://fosstodon.org/users/bloodaxe/statuses/117734322063513903",
+   "url": "https://fosstodon.org/@bloodaxe/117734322063513903",
+   "replies_count": 0,
+   "reblogs_count": 0,
+   "favourites_count": 1,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.world/@MichalBryxi\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>MichalBryxi</span></a></span> <span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@Em0nM4stodon\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Em0nM4stodon</span></a></span> 😂</p>",
+   "reblog": null,
+   "account": {
+    "id": "106694493890470079",
+    "username": "bloodaxe",
+    "acct": "user4@example.org",
+    "display_name": "Bloodaxe",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2021-08-03T00:00:00.000Z",
+    "note": "<p>I'm just a guy that loves <a href=\"https://fosstodon.org/tags/gaming\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>gaming</span></a> and <a href=\"https://fosstodon.org/tags/opensource\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>opensource</span></a>, despite not understanding how it all works 😁</p><p>I'm hoping that I can find the time and energy to learn more about coding, so I can contribute to FOSS projects in the future 😄</p><p>Still holding the line for <a href=\"https://fosstodon.org/tags/Squadron42\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Squadron42</span></a> and <a href=\"https://fosstodon.org/tags/StarCitizen\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>StarCitizen</span></a>, just barely... 🥲 </p><p>My posts will delete themselves after 2 months, unless they contain media or get pinned by me.</p>",
+    "url": "https://fosstodon.org/@bloodaxe",
+    "uri": "https://fosstodon.org/users/bloodaxe",
+    "avatar": "https://files.mastodon.social/cache/accounts/avatars/106/694/493/890/470/079/original/2ec086ce8375c5df.png",
+    "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/106/694/493/890/470/079/original/2ec086ce8375c5df.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/cache/accounts/headers/106/694/493/890/470/079/original/1f3f035c94befa5a.png",
+    "header_static": "https://files.mastodon.social/cache/accounts/headers/106/694/493/890/470/079/original/1f3f035c94befa5a.png",
+    "header_description": "",
+    "followers_count": 337,
+    "following_count": 269,
+    "statuses_count": 229,
+    "last_status_at": "2026-12-05",
+    "hide_collections": true,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "fields": [
+     {
+      "name": "Currently Playing",
+      "value": "Blade Runner and The Witcher 3",
+      "verified_at": null
+     },
+     {
+      "name": "Currently Reading",
+      "value": "Cosmic Chemistry - John C. Lennox; Think Again - Adam Grant; Politics without Politicians - Hélène Landemore",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [],
+   "mentions": [
+    {
+     "id": "114449630597550848",
+     "username": "MichalBryxi",
+     "url": "https://mastodon.world/@MichalBryxi",
+     "acct": "user2@example.org"
+    },
+    {
+     "id": "108197900008273315",
+     "username": "Em0nM4stodon",
+     "url": "https://infosec.exchange/@Em0nM4stodon",
+     "acct": "user3@example.org"
+    }
+   ],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  {
+   "id": "117734292680937578",
+   "created_at": "2026-12-05T14:58:55.000Z",
+   "in_reply_to_id": "117734246658154555",
+   "in_reply_to_account_id": "108197900008273315",
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://fosstodon.org/users/joel/statuses/117734292558555266",
+   "url": "https://fosstodon.org/@joel/117734292558555266",
+   "replies_count": 3,
+   "reblogs_count": 0,
+   "favourites_count": 8,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://infosec.exchange/@Em0nM4stodon\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>Em0nM4stodon</span></a></span> funnily enough I kinda hate boosts, I just like to see what people share themselves?</p><p>Don't get me wrong, I still boost myself and I still see boosts but sometimes, some people only boost, or will boost like 20 different things in 20 seconds with many random stuff I don't care about!!!</p><p>But it's okay, I just mute boosts of those folks and hope they forgive meee</p>",
+   "reblog": null,
+   "account": {
+    "id": "107339979125371909",
+    "username": "joel",
+    "acct": "user5@example.org",
+    "display_name": "Joel :casio: :blobcatderpy: 🇲🇽",
+    "locked": true,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2021-10-18T00:00:00.000Z",
+    "note": "<p>I blog quite a bit, reader, gamer, foss enjoyer &amp; contributor (barely).</p><p>I'm like the polar opposite of myself :blobcatderpy:</p><p>Mexican 🇲🇽, Mechatronics Engineer 🤖. Customization freak. 🎨</p><p><a href=\"https://fosstodon.org/tags/PSP\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>PSP</span></a> best handheld, <a href=\"https://fosstodon.org/tags/MiyooMiniPlus\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>MiyooMiniPlus</span></a> and <a href=\"https://fosstodon.org/tags/Anbernic\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Anbernic</span></a> devices too! 🕹️</p><p><a href=\"https://fosstodon.org/tags/ChronoTrigger\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>ChronoTrigger</span></a> is my favorite game 🗡️ <br>I solve a Rubik's cube in ~15 seconds⏳<br>I like <a href=\"https://fosstodon.org/tags/origami\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>origami</span></a> too. Christian ✝️</p><p>alt account: <span class=\"h-card\" translate=\"no\"><a href=\"https://polymaths.social/@joel\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>joel</span></a></span></p><p>Uses:<br>:arch: :neovim: :androidalt: :casio:</p><p><a href=\"https://fosstodon.org/tags/NoBot\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>NoBot</span></a> <a href=\"https://fosstodon.org/tags/NoBots\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>NoBots</span></a></p>",
+    "url": "https://fosstodon.org/@joel",
+    "uri": "https://fosstodon.org/users/joel",
+    "avatar": "https://files.mastodon.social/cache/accounts/avatars/107/339/979/125/371/909/original/0c7beb6787105685.png",
+    "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/107/339/979/125/371/909/original/0c7beb6787105685.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/cache/accounts/headers/107/339/979/125/371/909/original/677862e05849d6c5.jpeg",
+    "header_static": "https://files.mastodon.social/cache/accounts/headers/107/339/979/125/371/909/original/677862e05849d6c5.jpeg",
+    "header_description": "",
+    "followers_count": 3006,
+    "following_count": 1848,
+    "statuses_count": 10056,
+    "last_status_at": "2026-12-05",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "feature_approval": {
+     "automatic": [
+      "followers"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [
+     {
+      "shortcode": "blobcatderpy",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/287/596/original/c5c5b0e4071f702f.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/287/596/static/c5c5b0e4071f702f.png",
+      "visible_in_picker": true
+     },
+     {
+      "shortcode": "arch",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/154/305/original/884e5d18b1a06ed3.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/154/305/static/884e5d18b1a06ed3.png",
+      "visible_in_picker": true
+     },
+     {
+      "shortcode": "neovim",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/306/404/original/c215e853f2e02a55.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/306/404/static/c215e853f2e02a55.png",
+      "visible_in_picker": true
+     },
+     {
+      "shortcode": "androidalt",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/179/268/original/428d3babf67b9fff.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/179/268/static/428d3babf67b9fff.png",
+      "visible_in_picker": true
+     },
+     {
+      "shortcode": "casio",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/456/166/original/084fc662574b3e15.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/456/166/static/084fc662574b3e15.png",
+      "visible_in_picker": true
+     }
+    ],
+    "fields": [
+     {
+      "name": "Blog",
+      "value": "<a href=\"https://joelchrono.xyz\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">joelchrono.xyz</span><span class=\"invisible\"></span></a>",
+      "verified_at": "2026-12-04T22:22:16.466+00:00"
+     },
+     {
+      "name": "Contact Me",
+      "value": "<a href=\"https://joelchrono.xyz/contact\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">joelchrono.xyz/contact</span><span class=\"invisible\"></span></a>",
+      "verified_at": "2026-12-04T22:22:16.528+00:00"
+     },
+     {
+      "name": "Buy Me ☕",
+      "value": "<a href=\"https://ko-fi.com/joelchrono\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">ko-fi.com/joelchrono</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     },
+     {
+      "name": "Keyoxide",
+      "value": "<a href=\"https://keyoxide.org/2281776180B00C8FBA30BEA4E23D9C7FA57497A6\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">keyoxide.org/2281776180B00C8FB</span><span class=\"invisible\">A30BEA4E23D9C7FA57497A6</span></a>",
+      "verified_at": "2026-12-04T22:22:17.101+00:00"
+     }
+    ]
+   },
+   "media_attachments": [],
+   "mentions": [
+    {
+     "id": "108197900008273315",
+     "username": "Em0nM4stodon",
+     "url": "https://infosec.exchange/@Em0nM4stodon",
+     "acct": "user3@example.org"
+    }
+   ],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  }
+ ]
+}

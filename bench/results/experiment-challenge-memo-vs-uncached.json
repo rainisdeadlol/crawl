@@ -1,0 +1,30 @@
+{
+ "kind": "experiment",
+ "name": "challenge-memo-vs-uncached",
+ "sha": "0a0afb3836cf",
+ "corpus": 8,
+ "reps": 2,
+ "outputs_identical": true,
+ "mismatches": 0,
+ "old": {
+  "median_ms": 0.278,
+  "stdev_ms": 2.152,
+  "iqr_ms": [
+   0.0,
+   2.366
+  ],
+  "min_ms": 0.0,
+  "max_ms": 6.989
+ },
+ "new": {
+  "median_ms": 0.0,
+  "stdev_ms": 0.001,
+  "iqr_ms": [
+   0.0,
+   0.001
+  ],
+  "min_ms": 0.0,
+  "max_ms": 0.003
+ },
+ "verdict": "faster-and-identical"
+}

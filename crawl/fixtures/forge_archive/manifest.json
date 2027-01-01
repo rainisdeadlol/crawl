@@ -1,0 +1,22 @@
+{
+  "codeload_markupsafe_head": {
+    "endpoint": "https://codeload.github.com/pallets/markupsafe/tar.gz/HEAD",
+    "final_url": "https://codeload.github.com/pallets/markupsafe/tar.gz/HEAD",
+    "file": "codeload-markupsafe-head.tar.gz",
+    "status": 200,
+    "recorded_at": "2026-12-05T21:05:07+00:00",
+    "body_len": 104454,
+    "sha256": "6e8fedc4875455e2ddfa33157280630dd26ebf5a1da1f49b1df930ec91b8e779",
+    "etag": "54ee95a36db8d22223b410780f1882ee00055cdeccd716cce70c7526cc02952c",
+    "file_count": 47,
+    "member_count": 57,
+    "unpacked_bytes": 333006,
+    "archive_root": "markupsafe-HEAD",
+    "headers": {
+      "content-type": "application/x-gzip",
+      "content-disposition": "attachment; filename=markupsafe-HEAD.tar.gz",
+      "etag": "54ee95a36db8d22223b410780f1882ee00055cdeccd716cce70c7526cc02952c"
+    },
+    "note": "codeload sends no x-ratelimit-* headers; the API quota (60/h unauthenticated) does not apply to this host."
+  }
+}

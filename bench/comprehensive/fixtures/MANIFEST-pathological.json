@@ -1,0 +1,57 @@
+{
+ "empty.html": {
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "bytes": 0,
+  "planted": null
+ },
+ "tiny.html": {
+  "sha256": "cbb40d3ffb7c88d37d1e6ef1781ba42484c54c328ab9ae059c3824387edb2080",
+  "bytes": 98,
+  "planted": "PLANTED-tiny"
+ },
+ "deep-nesting.html": {
+  "sha256": "0ecf3e17047f3b45e509917a86151fc7af5aaff1d8f3da701785375afe80d636",
+  "bytes": 110090,
+  "planted": "PLANTED-deep"
+ },
+ "malformed.html": {
+  "sha256": "297b295640ccdcf4e489781fd980c590e73e26d060313f346491365bee310e0e",
+  "bytes": 127,
+  "planted": "PLANTED-malformed"
+ },
+ "encoding-utf16.html": {
+  "sha256": "eddaf031bce86f2c447678cbc72663ff033069f04a7f3132ebed664e8c05d87c",
+  "bytes": 200,
+  "planted": "PLANTED-utf16"
+ },
+ "encoding-latin1.html": {
+  "sha256": "9272db4a9f23b252a17de72e254c1fbd33028596290457bdd6f8014a2f53f2c3",
+  "bytes": 103,
+  "planted": "PLANTED-latin1"
+ },
+ "encoding-mislabeled.html": {
+  "sha256": "10e4f14782ff2ac472834d0d1372bfb1f4c453525f476d747be70649fed8ce8d",
+  "bytes": 111,
+  "planted": "PLANTED-mislabeled"
+ },
+ "script-only.html": {
+  "sha256": "c69184864ab53e5a7634bf997b8d2982cd7d97d3d50a13e39a767fb97ee2677a",
+  "bytes": 53,
+  "planted": null
+ },
+ "many-links.html": {
+  "sha256": "ecce542a98c42dce6521da2f910fd778c854a45bd2642b017572ef05e2e8fe36",
+  "bytes": 307872,
+  "planted": "PLANTED-links"
+ },
+ "redirect-chain.json": {
+  "sha256": "1b39edda2b378aefe598716551826b3f5d0993f69674565becdedfb597b2b0c7",
+  "bytes": 3406,
+  "planted": "https://redirect.test/hop/0"
+ },
+ "50mb.html": {
+  "sha256": "3b92780efc7a8043c3c6cbab23ac50e6f6f365b90352d631f140abb6d5d2c6fb",
+  "bytes": 49410096,
+  "planted": "PLANTED-50mb"
+ }
+}

@@ -1,0 +1,58 @@
+[
+ {
+  "fixture": "small(~KB)",
+  "size_kb": 0.4,
+  "gzip9_ratio_pct": 67.3,
+  "gzip9_MBps": 32,
+  "br11_ratio_pct": 55.3,
+  "br11_MBps": 38,
+  "zstd1_ratio_pct": 67.1,
+  "zstd1_MBps": 91,
+  "zstd3_ratio_pct": 67.3,
+  "zstd3_MBps": 92,
+  "zstd19_ratio_pct": 66.8,
+  "zstd19_MBps": 66
+ },
+ {
+  "fixture": "medium(~KB)",
+  "size_kb": 9.1,
+  "gzip9_ratio_pct": 8.2,
+  "gzip9_MBps": 310,
+  "br11_ratio_pct": 6.1,
+  "br11_MBps": 274,
+  "zstd1_ratio_pct": 7.7,
+  "zstd1_MBps": 1208,
+  "zstd3_ratio_pct": 7.8,
+  "zstd3_MBps": 928,
+  "zstd19_ratio_pct": 7.4,
+  "zstd19_MBps": 1047
+ },
+ {
+  "fixture": "large(~KB)",
+  "size_kb": 137.7,
+  "gzip9_ratio_pct": 1.1,
+  "gzip9_MBps": 514,
+  "br11_ratio_pct": 0.4,
+  "br11_MBps": 375,
+  "zstd1_ratio_pct": 0.5,
+  "zstd1_MBps": 7224,
+  "zstd3_ratio_pct": 0.5,
+  "zstd3_MBps": 7163,
+  "zstd19_ratio_pct": 0.5,
+  "zstd19_MBps": 5728
+ },
+ {
+  "fixture": "huge(~MB)",
+  "size_kb": 2752.3,
+  "gzip9_ratio_pct": 0.6,
+  "gzip9_MBps": 355,
+  "br11_ratio_pct": 0.0,
+  "br11_MBps": 326,
+  "zstd1_ratio_pct": 0.0,
+  "zstd1_MBps": 8670,
+  "zstd3_ratio_pct": 0.0,
+  "zstd3_MBps": 6982,
+  "zstd19_ratio_pct": 0.0,
+  "zstd19_MBps": 3498
+ }
+]

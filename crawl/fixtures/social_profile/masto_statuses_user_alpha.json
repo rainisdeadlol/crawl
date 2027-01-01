@@ -1,0 +1,422 @@
+[
+ {
+  "id": "117730800950731066",
+  "created_at": "2026-12-05T00:10:57.872Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": null,
+  "uri": "https://mastodon.social/users/Gargron/statuses/117730800950731066/activity",
+  "url": "https://mastodon.social/users/Gargron/statuses/117730800950731066/activity",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "",
+  "reblog": {
+   "id": "117728809487962144",
+   "created_at": "2026-12-04T15:44:26.000Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "es",
+   "uri": "https://masto.es/users/andrewblasco/statuses/117728809243923927",
+   "url": "https://masto.es/@andrewblasco/117728809243923927",
+   "replies_count": 6,
+   "reblogs_count": 14,
+   "favourites_count": 83,
+   "quotes_count": 0,
+   "edited_at": null,
+   "content": "<p>El otro día me llegó un autoregalo: ¡este peluchito de Mastodon! </p><p>¿A que es precioso? 🤩<br>Lo tengo cuidando de mis plantas :mastodance: </p><p><a href=\"https://masto.es/tags/Plushtodon\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Plushtodon</span></a> <a href=\"https://masto.es/tags/Mastodon\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Mastodon</span></a> <a href=\"https://masto.es/tags/ThisIsFine\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>ThisIsFine</span></a></p>",
+   "reblog": null,
+   "account": {
+    "id": "110316722053910682",
+    "username": "andrewblasco",
+    "acct": "user6@example.org",
+    "display_name": "Riquiñez :fedora:",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2023-05-05T00:00:00.000Z",
+    "note": "<p>Psicólogo. No uso diván. Me gusta hablar de <a href=\"https://masto.es/tags/pol%C3%ADtica\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>política</span></a>. Me fascinan las <a href=\"https://masto.es/tags/lenguas\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>lenguas</span></a>. Tecnofriki de confianza. <a href=\"https://masto.es/tags/Fotograf%C3%ADa\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Fotografía</span></a> de andar por casa.<br>Comento <a href=\"https://masto.es/tags/series\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>series</span></a> pero sin spoilers. Me gustan la <a href=\"https://masto.es/tags/jardiner%C3%ADa\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>jardinería</span></a> y la <a href=\"https://masto.es/tags/reposter%C3%ADa\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>repostería</span></a>. <br>L(G)TBI 🏳️‍🌈 Espacio seguro 🏳️‍⚧️<br>Desde Valladolid, mas sempre com morrinha da <a href=\"https://masto.es/tags/Galiza\" class=\"mention hashtag\" rel=\"nofollow noopener\" target=\"_blank\">#<span>Galiza</span></a>.</p><p>Mis toots se borran a los 3 meses.</p>",
+    "url": "https://masto.es/@andrewblasco",
+    "uri": "https://masto.es/users/andrewblasco",
+    "avatar": "https://files.mastodon.social/cache/accounts/avatars/110/316/722/053/910/682/original/b59e06721b0df541.jpg",
+    "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/110/316/722/053/910/682/original/b59e06721b0df541.jpg",
+    "avatar_description": "Selfie de cerca de la cara de Andrés. Está de perfil, aunque mirando a cámara. Destaca su barba y pelo castaño oscuros sobre un fondo blanco.",
+    "header": "https://files.mastodon.social/cache/accounts/headers/110/316/722/053/910/682/original/10fe7dabc0a0c4aa.jpg",
+    "header_static": "https://files.mastodon.social/cache/accounts/headers/110/316/722/053/910/682/original/10fe7dabc0a0c4aa.jpg",
+    "header_description": "Una pared de azulejos con un patrón en colores blanco, azul claro y azul oscuro.",
+    "followers_count": 1058,
+    "following_count": 477,
+    "statuses_count": 4320,
+    "last_status_at": "2026-12-05",
+    "hide_collections": true,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [
+     {
+      "shortcode": "fedora",
+      "url": "https://files.mastodon.social/cache/custom_emojis/images/000/591/069/original/3b6db230997b75ff.png",
+      "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/591/069/static/3b6db230997b75ff.png",
+      "visible_in_picker": true
+     }
+    ],
+    "fields": [
+     {
+      "name": "Fotografías 📷",
+      "value": "<a href=\"https://vernissage.photos/@AndrewBlasco\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"\">vernissage.photos/@AndrewBlasco</span><span class=\"invisible\"></span></a>",
+      "verified_at": null
+     },
+     {
+      "name": "BookWyrm 📚",
+      "value": "<a href=\"https://comelibros.club/user/AndrewBlasco\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">comelibros.club/user/AndrewBla</span><span class=\"invisible\">sco</span></a>",
+      "verified_at": null
+     },
+     {
+      "name": "Leyendo",
+      "value": "El largo viaje a un pequeño planeta iracundo, Becky Chambers",
+      "verified_at": null
+     },
+     {
+      "name": "Blog: Una servilleta de bar",
+      "value": "<a href=\"https://servilletadebar.bearblog.dev/blog/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">servilletadebar.bearblog.dev/b</span><span class=\"invisible\">log/</span></a>",
+      "verified_at": null
+     }
+    ]
+   },
+   "media_attachments": [
+    {
+     "id": "117728809404536027",
+     "type": "image",
+     "url": "https://files.mastodon.social/cache/media_attachments/files/117/728/809/404/536/027/original/545018c8894d6a51.jpg",
+     "preview_url": "https://files.mastodon.social/cache/media_attachments/files/117/728/809/404/536/027/small/545018c8894d6a51.jpg",
+     "remote_url": "https://masto.es/system/media_attachments/files/117/728/792/034/351/846/original/57d53a6bf3d27b98.jpg",
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1663,
+       "height": 1247,
+       "size": "1663x1247",
+       "aspect": 1.3336006415396953
+      },
+      "small": {
+       "width": 554,
+       "height": 415,
+       "size": "554x415",
+       "aspect": 1.3349397590361445
+      }
+     },
+     "description": "Dos plantas grandes, en macetas de barro, están apoyadas en una rejilla con patas algo elevada del suelo.\n\nEn el centro, destaca un peluche de un mastodonte (un elefante), pequeñito y de un color verde claro muy llamativo.\n\nEl peluche no es más grande que las macetas, y parece estar sentado en la rejilla, disfrutando tranquilamente rodeado de plantas. La planta al lado izquierdo es un cactus de navidad que ya empieza a dar los primeros capullos de unas flores rosas, y la del lado derecho es una suculenta, probablemente un árbol de jade.",
+     "blurhash": "UTFFsYx]4VIU?wt8NENF%OxboaWA%LtQRkWB"
+    }
+   ],
+   "mentions": [],
+   "tags": [
+    {
+     "name": "plushtodon",
+     "url": "https://mastodon.social/tags/plushtodon"
+    },
+    {
+     "name": "mastodon",
+     "url": "https://mastodon.social/tags/mastodon"
+    },
+    {
+     "name": "thisisfine",
+     "url": "https://mastodon.social/tags/thisisfine"
+    }
+   ],
+   "emojis": [
+    {
+     "shortcode": "mastodance",
+     "url": "https://files.mastodon.social/cache/custom_emojis/images/000/485/565/original/182872df2949d722.png",
+     "static_url": "https://files.mastodon.social/cache/custom_emojis/images/000/485/565/static/182872df2949d722.png",
+     "visible_in_picker": true
+    }
+   ],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  "application": null,
+  "account": {
+   "id": "1",
+   "username": "Gargron",
+   "acct": "Gargron",
+   "display_name": "Alpha User",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2016-03-16T00:00:00.000Z",
+   "note": "<p>Executive Strategy &amp; Product Advisor of <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Mastodon\" class=\"u-url mention\">@<span>Mastodon</span></a></span>. Film photography, prog metal, Dota 2. Likes all things analog. Luddite.</p>",
+   "url": "https://mastodon.social/@Gargron",
+   "uri": "https://mastodon.social/users/Gargron",
+   "avatar": "https://files.mastodon.social/accounts/avatars/000/000/001/original/6b2384b33799a0dd.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/000/000/001/original/6b2384b33799a0dd.png",
+   "avatar_description": "A white man with medium-length black hair, a short beard and a mustache, wearing dark-framed glasses and a white t-shirt, holding a Pentax 6x7 camera.",
+   "header": "https://files.mastodon.social/accounts/headers/000/000/001/original/d13e4417706a5fec.jpg",
+   "header_static": "https://files.mastodon.social/accounts/headers/000/000/001/original/d13e4417706a5fec.jpg",
+   "header_description": "",
+   "followers_count": 381843,
+   "following_count": 770,
+   "statuses_count": 83034,
+   "last_status_at": "2026-12-05",
+   "hide_collections": false,
+   "show_media": true,
+   "show_media_replies": false,
+   "show_featured": true,
+   "noindex": true,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": [
+    {
+     "name": "GitHub",
+     "value": "<a href=\"https://github.com/Gargron\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/Gargron</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2023-02-07T23:24:40.347+00:00"
+    },
+    {
+     "name": "Portfolio",
+     "value": "<a href=\"https://eugenrochko.com\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">eugenrochko.com</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2024-07-06T01:06:10.801+00:00"
+    }
+   ]
+  },
+  "media_attachments": [],
+  "mentions": [],
+  "tags": [],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+   "automatic": [
+    "public"
+   ],
+   "manual": [],
+   "current_user": "denied"
+  }
+ },
+ {
+  "id": "117725481019011291",
+  "created_at": "2026-12-04T01:38:02.167Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": null,
+  "uri": "https://mastodon.social/users/Gargron/statuses/117725481019011291/activity",
+  "url": "https://mastodon.social/users/Gargron/statuses/117725481019011291/activity",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 0,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "",
+  "reblog": {
+   "id": "117724370835095586",
+   "created_at": "2026-12-03T20:55:42.086Z",
+   "in_reply_to_id": null,
+   "in_reply_to_account_id": null,
+   "sensitive": false,
+   "spoiler_text": "",
+   "visibility": "public",
+   "language": "en",
+   "uri": "https://mastodon.social/users/MrLovenstein/statuses/117724370835095586",
+   "url": "https://mastodon.social/@MrLovenstein/117724370835095586",
+   "replies_count": 3,
+   "reblogs_count": 65,
+   "favourites_count": 232,
+   "quotes_count": 1,
+   "edited_at": null,
+   "content": "",
+   "reblog": null,
+   "application": {
+    "name": "Web",
+    "website": null
+   },
+   "account": {
+    "id": "236983",
+    "username": "MrLovenstein",
+    "acct": "MrLovenstein",
+    "display_name": "J. L. Westover",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": false,
+    "group": false,
+    "created_at": "2017-11-13T00:00:00.000Z",
+    "note": "<p>My new book &amp; complete box set are available for pre-order HERE ✨ <a href=\"https://mr-lovenstein-presents-fun.backerkit.com/hosted_preorders\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">mr-lovenstein-presents-fun.bac</span><span class=\"invisible\">kerkit.com/hosted_preorders</span></a></p>",
+    "url": "https://mastodon.social/@MrLovenstein",
+    "uri": "https://mastodon.social/users/MrLovenstein",
+    "avatar": "https://files.mastodon.social/accounts/avatars/000/236/983/original/0d15163171048b4b.png",
+    "avatar_static": "https://files.mastodon.social/accounts/avatars/000/236/983/original/0d15163171048b4b.png",
+    "avatar_description": "",
+    "header": "https://files.mastodon.social/accounts/headers/000/236/983/original/e9486716e75c73b2.jpg",
+    "header_static": "https://files.mastodon.social/accounts/headers/000/236/983/original/e9486716e75c73b2.jpg",
+    "header_description": "",
+    "followers_count": 87209,
+    "following_count": 12,
+    "statuses_count": 1735,
+    "last_status_at": "2026-12-04",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+     "automatic": [
+      "public"
+     ],
+     "manual": [],
+     "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": []
+   },
+   "media_attachments": [
+    {
+     "id": "117724370509543169",
+     "type": "image",
+     "url": "https://files.mastodon.social/media_attachments/files/117/724/370/509/543/169/original/604da1cebb617f60.png",
+     "preview_url": "https://files.mastodon.social/media_attachments/files/117/724/370/509/543/169/small/604da1cebb617f60.png",
+     "remote_url": null,
+     "preview_remote_url": null,
+     "text_url": null,
+     "meta": {
+      "original": {
+       "width": 1080,
+       "height": 1080,
+       "size": "1080x1080",
+       "aspect": 1.0
+      },
+      "small": {
+       "width": 480,
+       "height": 480,
+       "size": "480x480",
+       "aspect": 1.0
+      }
+     },
+     "description": null,
+     "blurhash": "URMkLVO$xu$_~user7@example.org-i_kVp[#ZafSg"
+    }
+   ],
+   "mentions": [],
+   "tags": [],
+   "emojis": [],
+   "tagged_collections": [],
+   "quote": null,
+   "card": null,
+   "poll": null,
+   "quote_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   }
+  },
+  "application": null,
+  "account": {
+   "id": "1",
+   "username": "Gargron",
+   "acct": "Gargron",
+   "display_name": "Alpha User",
+   "locked": false,
+   "bot": false,
+   "discoverable": true,
+   "indexable": true,
+   "group": false,
+   "created_at": "2016-03-16T00:00:00.000Z",
+   "note": "<p>Executive Strategy &amp; Product Advisor of <span class=\"h-card\" translate=\"no\"><a href=\"https://mastodon.social/@Mastodon\" class=\"u-url mention\">@<span>Mastodon</span></a></span>. Film photography, prog metal, Dota 2. Likes all things analog. Luddite.</p>",
+   "url": "https://mastodon.social/@Gargron",
+   "uri": "https://mastodon.social/users/Gargron",
+   "avatar": "https://files.mastodon.social/accounts/avatars/000/000/001/original/6b2384b33799a0dd.png",
+   "avatar_static": "https://files.mastodon.social/accounts/avatars/000/000/001/original/6b2384b33799a0dd.png",
+   "avatar_description": "A white man with medium-length black hair, a short beard and a mustache, wearing dark-framed glasses and a white t-shirt, holding a Pentax 6x7 camera.",
+   "header": "https://files.mastodon.social/accounts/headers/000/000/001/original/d13e4417706a5fec.jpg",
+   "header_static": "https://files.mastodon.social/accounts/headers/000/000/001/original/d13e4417706a5fec.jpg",
+   "header_description": "",
+   "followers_count": 381843,
+   "following_count": 770,
+   "statuses_count": 83034,
+   "last_status_at": "2026-12-05",
+   "hide_collections": false,
+   "show_media": true,
+   "show_media_replies": false,
+   "show_featured": true,
+   "noindex": true,
+   "feature_approval": {
+    "automatic": [
+     "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+   },
+   "emojis": [],
+   "roles": [],
+   "fields": [
+    {
+     "name": "GitHub",
+     "value": "<a href=\"https://github.com/Gargron\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">github.com/Gargron</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2023-02-07T23:24:40.347+00:00"
+    },
+    {
+     "name": "Portfolio",
+     "value": "<a href=\"https://eugenrochko.com\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">eugenrochko.com</span><span class=\"invisible\"></span></a>",
+     "verified_at": "2024-07-06T01:06:10.801+00:00"
+    }
+   ]
+  },
+  "media_attachments": [],
+  "mentions": [],
+  "tags": [],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+   "automatic": [
+    "public"
+   ],
+   "manual": [],
+   "current_user": "denied"
+  }
+ }
+]

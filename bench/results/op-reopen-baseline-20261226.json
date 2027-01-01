@@ -1,0 +1,177 @@
+{
+ "label": "op-reopen-baseline-20261226",
+ "rows": [
+  {
+   "category": "import",
+   "config": "crawl.pipeline, fresh process",
+   "median_ms": 852.1,
+   "p95_ms": 852.1,
+   "n": 3
+  },
+  {
+   "category": "single",
+   "config": "small",
+   "median_ms": 13.0,
+   "p95_ms": 13.1,
+   "n": 5,
+   "throughput_pps": 76.9,
+   "quality": {
+    "chars": 301,
+    "sha": "a606bca2ce3f",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "single",
+   "config": "medium",
+   "median_ms": 21.8,
+   "p95_ms": 22.0,
+   "n": 5,
+   "throughput_pps": 45.9,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "single",
+   "config": "large",
+   "median_ms": 100.6,
+   "p95_ms": 101.6,
+   "n": 5,
+   "throughput_pps": 9.9,
+   "quality": {
+    "chars": 2108,
+    "sha": "c0c7d597f616",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "js",
+   "config": "cold browser",
+   "median_ms": 6675.2,
+   "p95_ms": null,
+   "n": 1,
+   "quality": {
+    "chars": 152,
+    "sha": "ef2b0d686443",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "js",
+   "config": "warm render",
+   "median_ms": 1390.7,
+   "p95_ms": 1402.5,
+   "n": 5
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=1",
+   "median_ms": 1314.2,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 3.0,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=2",
+   "median_ms": 341.4,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 23.4,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=4",
+   "median_ms": 480.4,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 33.3,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "4x medium, workers=8",
+   "median_ms": 666.5,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 48.0,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "16x medium, w4, reused pool, call 1",
+   "median_ms": 471.8,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 33.9,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "16x medium, w4, reused pool, call 2",
+   "median_ms": 152.8,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 104.7,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "batch",
+   "config": "16x medium, w4, reused pool, call 3",
+   "median_ms": 150.7,
+   "p95_ms": null,
+   "n": 1,
+   "throughput_pps": 106.1,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3"
+   }
+  },
+  {
+   "category": "warm",
+   "config": "sequential medium",
+   "median_ms": 22.4,
+   "p95_ms": 25.7,
+   "n": 10,
+   "quality": {
+    "chars": 2080,
+    "sha": "a5c3e72069c3",
+    "status": "ok"
+   }
+  },
+  {
+   "category": "cold-start",
+   "config": "CLI, fresh process",
+   "median_ms": 1062.8,
+   "p95_ms": 1062.8,
+   "n": 3,
+   "quality": {
+    "chars": 301,
+    "status": "ok"
+   }
+  }
+ ]
+}

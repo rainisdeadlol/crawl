@@ -1,0 +1,1493 @@
+{
+ "kind": "re",
+ "pages": 8,
+ "str_passes": 358,
+ "compiles": 213,
+ "compile_ms": 31.6,
+ "sites": [
+  {
+   "site": "metadata.py:500:<genexpr>",
+   "pattern": "/tag(?:y|ies|s)?/",
+   "str_calls": 53,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "metadata.py:500:<genexpr>",
+   "pattern": "/categor(?:y|ies|s)?/",
+   "str_calls": 53,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "utils.py:667:language_code",
+   "pattern": "[\\s,;]+",
+   "str_calls": 8,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "utils.py:668:language_code",
+   "pattern": "[-_]",
+   "str_calls": 8,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "_strptime.py:456:pattern",
+   "pattern": "([\\\\.^$*+?\\(\\){}\\[\\]|])",
+   "str_calls": 7,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "_strptime.py:457:pattern",
+   "pattern": "\\s+",
+   "str_calls": 7,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "_strptime.py:458:pattern",
+   "pattern": "'",
+   "str_calls": 7,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "_strptime.py:471:pattern",
+   "pattern": "%[-_0^#]*[0-9]*([OE]?\\\\?.?)",
+   "str_calls": 7,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "__init__.py:856:normalize",
+   "pattern": "[-_.]+",
+   "str_calls": 4,
+   "compiles": 0,
+   "compile_ms": 0.0
+  },
+  {
+   "site": "trafilatura_patches.py:71:_patched_prune_unwanted_nodes",
+   "pattern": "^shar|social|viral|newsletter|syndication|tags|sidebar|banner|br",
+   "str_calls": 2,
+   "compiles": 2,
+   "compile_ms": 0.86
+  },
+  {
+   "site": "configparser.py:429:BasicInterpolation",
+   "pattern": "%\\(([^)]+)\\)s",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "configparser.py:490:ExtendedInterpolation",
+   "pattern": "\\$\\{([^}]+)\\}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "configparser.py:644:RawConfigParser",
+   "pattern": "\n        \\[                                 # [\n        (?P<head",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "configparser.py:646:RawConfigParser",
+   "pattern": "\n        (?P<option>                        # very permissive!\n ",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.25
+  },
+  {
+   "site": "configparser.py:649:RawConfigParser",
+   "pattern": "\n        (?P<option>                        # very permissive!\n ",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.23
+  },
+  {
+   "site": "configparser.py:651:RawConfigParser",
+   "pattern": "\\S",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "configparser.py:1419:ConverterMapping",
+   "pattern": "^get(?P<name>.+)$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "constant.py:803:<module>",
+   "pattern": "(?:(?:encoding)|(?:charset)|(?:coding))(?:[\\:= ]{1,10})(?:[\\\"\\']",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.58
+  },
+  {
+   "site": "hosts.py:86:<module>",
+   "pattern": "[0-9]+|0[xX][0-9a-fA-F]*",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "urlutils.py:17:<module>",
+   "pattern": "&#0*38;|&#x0*26;",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "urlutils.py:18:<module>",
+   "pattern": "(?:feed(?:burner|proxy))",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "filters.py:22:<module>",
+   "pattern": "^(?:[a-zA-Z0-9](?:[a-zA-Z0-9-_]{0,61}[A-Za-z0-9])?\\.)+[A-Za-z0-9",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.84
+  },
+  {
+   "site": "filters.py:39:<module>",
+   "pattern": "(?:/(?:feed|rss)|_archive\\.html)/*$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "filters.py:40:<module>",
+   "pattern": "/(?:wp-(?:admin|content|includes|json|themes)|paged?|seite|searc",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.51
+  },
+  {
+   "site": "filters.py:50:<module>",
+   "pattern": "[^0-9]/[0-9]+/[0-9]+/$|[^0-9]/(?:19|20)[0-9]{2}/$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "filters.py:51:<module>",
+   "pattern": "[/-](img|jpg|png)(\\b|_)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "filters.py:52:<module>",
+   "pattern": "\\.(atom|json|css|xml|js|jpg|jpeg|png|svg|gif|tiff|pdf|ogg|mp3|m4",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.19
+  },
+  {
+   "site": "filters.py:57:<module>",
+   "pattern": "\\.(atom|json|css|xml|js|jpg|jpeg|png|svg|gif|tiff|pdf|ogg|mp3|m4",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.25
+  },
+  {
+   "site": "filters.py:60:<module>",
+   "pattern": "[/_-](?:bild-?kontakte|fick|gangbang|incest|live-?cams?|live-?ch",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.38
+  },
+  {
+   "site": "filters.py:67:<module>",
+   "pattern": "https?://[^/]+/[a-z]{2}(?:[_-][a-z]{2})?(?:/|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.39
+  },
+  {
+   "site": "filters.py:71:<module>",
+   "pattern": "/([a-z]{2})(?:[_-][a-z]{2})?(?=/)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.31
+  },
+  {
+   "site": "filters.py:72:<module>",
+   "pattern": "/([a-z]{2})(?:[_-][a-z]{2})?(?=/|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.37
+  },
+  {
+   "site": "filters.py:75:<module>",
+   "pattern": "https?://([a-z]{2})\\.(?:[^.]{4,})\\.(?:[^.]+)(?:\\.[^.]+)?(?:/|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.24
+  },
+  {
+   "site": "filters.py:80:<module>",
+   "pattern": "[/_-](archives|auth?or|[ck]at|category|kategorie|paged?|schlagwo",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.2
+  },
+  {
+   "site": "filters.py:84:<module>",
+   "pattern": "/([ck]onta[ck]t|datenschutzerkl(?:.|%[0-9a-f]{2}){1,2}rung|login",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.42
+  },
+  {
+   "site": "filters.py:90:<module>",
+   "pattern": ".{0,5}/(default|home|index)(\\.[a-z]{3,5})?/?$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.23
+  },
+  {
+   "site": "filters.py:95:<module>",
+   "pattern": "\\.[a-z]{2,5}$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "clean.py:17:<module>",
+   "pattern": "https?://",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "clean.py:18:<module>",
+   "pattern": "(https?://[^\">&? ]+?)(?:https?://)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "clean.py:20:<module>",
+   "pattern": "https?://.+?(https?://.+?)(?:https?://|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "clean.py:26:<module>",
+   "pattern": "/+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "clean.py:27:<module>",
+   "pattern": "^(?:/\\.\\.(?![^/]))+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "clean.py:31:<module>",
+   "pattern": "</?[a-z]{,4}?>|{.+?}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "clean.py:32:<module>",
+   "pattern": "/\\&$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "clean.py:33:<module>",
+   "pattern": "(.*?)[<>\"\\s]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "clean.py:38:<module>",
+   "pattern": "^(?:dc|fbc|gc|twc|yc|ysc)lid|^(?:click|gbra|msclk|igsh|partner|w",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.29
+  },
+  {
+   "site": "url.py:17:<module>",
+   "pattern": "%[a-fA-F0-9]{2}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "url.py:18:<module>",
+   "pattern": "%[a-fA-F0-9]{2}|%",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "url.py:19:<module>",
+   "pattern": "^(?:[a-zA-Z][a-zA-Z0-9+-]*:|/)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "url.py:20:<module>",
+   "pattern": "[\\x00-\\x20\\x7f]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "url.py:21:<module>",
+   "pattern": "^(?:([a-zA-Z][a-zA-Z0-9+.-]*):)?(?://([^\\\\/?#]*))?([^?#]*)(?:\\?(",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.37
+  },
+  {
+   "site": "url.py:60:<module>",
+   "pattern": "^(/[^?#]*)(?:\\?([^#]*))?(?:#.*)?$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "url.py:62:<module>",
+   "pattern": "^(?:0[xX][0-9a-fA-F]+|[0-9]+)(?:\\.(?:0[xX][0-9a-fA-F]+|[0-9]+)){",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.13
+  },
+  {
+   "site": "url.py:65:<module>",
+   "pattern": "^(?:(?:[0-9A-Fa-f]{1,4}:){6}(?:[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{1,4}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 1.05
+  },
+  {
+   "site": "url.py:66:<module>",
+   "pattern": "^\\[(?:(?:[0-9A-Fa-f]{1,4}:){6}(?:[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{1,",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 1.08
+  },
+  {
+   "site": "url.py:67:<module>",
+   "pattern": "^(?:(?:[0-9A-Fa-f]{1,4}:){6}(?:[0-9A-Fa-f]{1,4}:[0-9A-Fa-f]{1,4}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 1.01
+  },
+  {
+   "site": "url.py:68:<module>",
+   "pattern": "((?:%25|%)(?:[ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwx",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.13
+  },
+  {
+   "site": "url.py:75:<module>",
+   "pattern": "^((?:[^\\[\\]%:/?#]|%[a-fA-F0-9]{2})*|(?:[0-9]{1,3}\\.){3}[0-9]{1,3",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 1.16
+  },
+  {
+   "site": "connection.py:79:<module>",
+   "pattern": "[^-!#$%&'*+.^_`|~0-9a-zA-Z]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "connection.py:82:<module>",
+   "pattern": "(?:(?<![ \\t])[ \\t]+)?\\r\\n[ \\t]+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "core.py:41:<module>",
+   "pattern": "<a\\s+[^<>]+?>",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "core.py:42:<module>",
+   "pattern": "hreflang=[\"\\']?([a-z-]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.22
+  },
+  {
+   "site": "core.py:44:<module>",
+   "pattern": "href=[\"\\']?([^ ]*?)([\"\\' >])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "utils.py:127:<module>",
+   "pattern": "^< ?! ?DOCTYPE[^>]*/[^<>]*>",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "utils.py:128:<module>",
+   "pattern": "(<html.*?)\\s*/>",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "utils.py:129:<module>",
+   "pattern": "(<!--.*?-->|<[^>]*>)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "utils.py:133:<module>",
+   "pattern": "[\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\\\u000b\\\f\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f\ufffe\uffff]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.23
+  },
+  {
+   "site": "utils.py:136:<module>",
+   "pattern": "&#(?:0*(?:[0-8]|1[124-9]|2[0-9]|3[01]|6553[45])(?![0-9])|[xX]0*(",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.18
+  },
+  {
+   "site": "utils.py:155:<module>",
+   "pattern": "^https?://|/+$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "utils.py:158:<module>",
+   "pattern": "\\S\\.(avif|bmp|gif|hei[cf]|jpe?g|png|webp)(\\b|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "utils.py:165:<module>",
+   "pattern": "([a-z]{2})",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "utils.py:168:<module>",
+   "pattern": "\\W*(Drucken|E-?Mail|Facebook|Flipboard|Google|Instagram|Linkedin",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.21
+  },
+  {
+   "site": "configparser.py:600:__init__",
+   "pattern": "^(\\#).*|^(;).*",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*\\*",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*_",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*`",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*\\~",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*\\[",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*\\]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:94:<module>",
+   "pattern": "\\\\*<",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "xml.py:97:<module>",
+   "pattern": "^( {0,3})(#{1,6})(?=[ \\t]|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "xml.py:98:<module>",
+   "pattern": "^( {0,3})(>)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "xml.py:99:<module>",
+   "pattern": "^( {0,3})([-+])(?=[ \\t]|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "xml.py:100:<module>",
+   "pattern": "^( {0,3})(\\d{1,9})([.)])(?=[ \\t]|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "xml.py:105:<module>",
+   "pattern": "((?<![\\\\`])(`+)(?!`).+?(?<!`)\\2(?!`))|(?<!\\\\)([\\[\\]])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "xml.py:108:<module>",
+   "pattern": "(?<!\\S)\\\\\\[(.+?)\\\\\\]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "xml.py:109:<module>",
+   "pattern": "\\\\\\((.+?)\\\\\\)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "xml.py:118:<module>",
+   "pattern": "((?s:(?<!\\S)\\\\\\[.+?\\\\\\])|\\\\\\(.+?\\\\\\)|(?<![\\\\$])\\$\\$[^$]+?\\$\\$|(?",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.15
+  },
+  {
+   "site": "xml.py:121:<module>",
+   "pattern": "&(#(?:[0-9]+|[xX][0-9a-fA-F]+);|[A-Za-z][A-Za-z0-9]+;)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "baseline.py:29:<module>",
+   "pattern": "</(a|abbr|address|article|aside|b|blockquote|body|br|caption|cit",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.75
+  },
+  {
+   "site": "baseline.py:52:<module>",
+   "pattern": "articleBody|reviewBody|recipeInstructions|acceptedAnswer|\"Produc",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "deduplication.py:19:<module>",
+   "pattern": "\\.[^/?#]{2,63}$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "justext_lite.py:55:<module>",
+   "pattern": "display\\s*:\\s*none",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "justext_lite.py:56:<module>",
+   "pattern": "faq|accordion|collaps",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "justext_lite.py:71:<module>",
+   "pattern": "\\s*[\\n\\r]\\s*",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "justext_lite.py:72:<module>",
+   "pattern": "[^\\S\\n]+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "xpaths.py:399:<module>",
+   "pattern": "^comments|comment-?list|ProductReviews",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "xpaths.py:400:<module>",
+   "pattern": "^[Cc]omments|commentlist|comments-list|sidebar|is-hidden|quote|e",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.18
+  },
+  {
+   "site": "xpaths.py:404:<module>",
+   "pattern": "author[- ]?name|AuthorName|authorName",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "xpaths.py:405:<module>",
+   "pattern": "author|zuozhe|bianji|xiaobian",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "xpaths.py:406:<module>",
+   "pattern": "author|channel-name|zuozhe|bianji|xiaobian|submitted-by|posted-b",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "xpaths.py:407:<module>",
+   "pattern": "[Aa]uthor",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "xpaths.py:408:<module>",
+   "pattern": "[Aa]uthor|screenname|writer|[Bb]yline",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "main_extractor.py:52:<module>",
+   "pattern": "[\\w+#.-]+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "readability_lxml.py:36:<module>",
+   "pattern": "\\.( |$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "readability_lxml.py:50:<module>",
+   "pattern": "combx|comment|community|disqus|extra|foot|header|menu|remark|rss",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "readability_lxml.py:53:<module>",
+   "pattern": "and|article|body|column|content|main|shadow",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "readability_lxml.py:54:<module>",
+   "pattern": "article|body|content|entry|hentry|main|page|pagination|post|text",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "readability_lxml.py:58:<module>",
+   "pattern": "button|combx|comment|com-|contact|figure|foot|footer|footnote|fo",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.27
+  },
+  {
+   "site": "readability_lxml.py:62:<module>",
+   "pattern": "https?:\\/\\/(?:www\\.)?(?:youtube|vimeo)\\.com",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "readability_lxml.py:326:<module>",
+   "pattern": "-ad-|ai2html|banner|breadcrumbs|combx|comment|community|cover-wr",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.27
+  },
+  {
+   "site": "readability_lxml.py:331:<module>",
+   "pattern": "display:\\s*none",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "_parser.py:60:_timelex",
+   "pattern": "([.,])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "utils.py:41:<module>",
+   "pattern": "^< ?! ?DOCTYPE.+?/ ?>",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "utils.py:42:<module>",
+   "pattern": "(<html.*?)\\s*/>",
+   "str_calls": 1,
+   "compiles": 0,
+   "compile_ms": 0.0
+  },
+  {
+   "site": "extractors.py:72:<module>",
+   "pattern": "\\b(\\d{8})\\b",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "extractors.py:73:<module>",
+   "pattern": "(?:\\D|^)(?:(?P<year>(?:199[0-9]|20[0-3][0-9]))[\\-/.](?P<month>[0",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.23
+  },
+  {
+   "site": "extractors.py:77:<module>",
+   "pattern": "(?:\\D|^)(?:(?P<year>(?:199[0-9]|20[0-3][0-9]))[\\-/.](?P<month>[0",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.17
+  },
+  {
+   "site": "extractors.py:84:<module>",
+   "pattern": "(?P<month>(?<![^\\W\\d_])[^\\W\\d_]{3,})\\s(?P<day>[0-3]?[0-9])(?:st|",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.31
+  },
+  {
+   "site": "extractors.py:92:<module>",
+   "pattern": "\\D((?:199[0-9]|20[0-3][0-9]))[/_-]([0-1]?[0-9])[/_-]([0-3]?[0-9]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.13
+  },
+  {
+   "site": "extractors.py:97:<module>",
+   "pattern": "\"dateModified\": ?\"((?:199[0-9]|20[0-3][0-9])-[0-1]?[0-9]-[0-3]?[",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.21
+  },
+  {
+   "site": "extractors.py:100:<module>",
+   "pattern": "\"datePublished\": ?\"((?:199[0-9]|20[0-3][0-9])-[0-1]?[0-9]-[0-3]?",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.21
+  },
+  {
+   "site": "extractors.py:132:<module>",
+   "pattern": "[.:,_/ -]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "extractors.py:133:<module>",
+   "pattern": "(?<!\\d)\\d{4}(?!\\d)|\\b(?:jan|januar|j\u00e4nner|january|januari|janvie",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.55
+  },
+  {
+   "site": "extractors.py:137:<module>",
+   "pattern": "(?<!\\d)\\d{1,2}(?!\\d)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "extractors.py:139:<module>",
+   "pattern": "[^\\W\\d_]{3,}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "extractors.py:178:<module>",
+   "pattern": "^\\d{2}:\\d{2}(?: |:|$)|^\\D*\\d{4}\\D*$|[$\u20ac\u00a5\u04b0\u00a3\u00a2\u20bd\u20b1\u0e3f#\u20b9]|[A-Z]{3}[^A-Z]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.46
+  },
+  {
+   "site": "extractors.py:192:<module>",
+   "pattern": "[0-9]{1,4}[./][0-9]{1,2}[./][0-9]{2,4}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "extractors.py:195:<module>",
+   "pattern": "(?:date[^0-9\"]{,20}|updated|last-modified|published|posted|on)[ ",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.9
+  },
+  {
+   "site": "core.py:186:<module>",
+   "pattern": "\\D+$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "core.py:188:<module>",
+   "pattern": "((?:199[0-9]|20[0-3][0-9])-[0-1]?[0-9]-[0-3]?[0-9])([T ][0-9]{2}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.22
+  },
+  {
+   "site": "core.py:190:<module>",
+   "pattern": "((?:199[0-9]|20[0-3][0-9])-[0-1]?[0-9]-[0-3]?[0-9])([T ][0-9]{2}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.27
+  },
+  {
+   "site": "core.py:193:<module>",
+   "pattern": "([0-3]?[0-9])[/.-]([0-1]?[0-9])[/.-]((?:199[0-9]|20[0-3][0-9]))",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "core.py:194:<module>",
+   "pattern": "([0-3]?[0-9])/([0-1]?[0-9])/([0-9]{2})|([0-3]?[0-9])[.-]([0-1]?[",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.15
+  },
+  {
+   "site": "core.py:197:<module>",
+   "pattern": "([0-1]?[0-9])[/.-]((?:199[0-9]|20[0-3][0-9]))",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "core.py:200:<module>",
+   "pattern": "^\\D?((?:199[0-9]|20[0-3][0-9]))",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "core.py:202:<module>",
+   "pattern": "(?:\u00a9|\\&copy;|Copyright|\\(c\\))\\D{0,99}(?:(?:199[0-9]|20[0-3][0-9]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.18
+  },
+  {
+   "site": "core.py:205:<module>",
+   "pattern": "/([0-9]{4}/[0-9]{2}/[0-9]{2})[01/]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "core.py:206:<module>",
+   "pattern": "\\D([0-9]{4}[/.-][0-9]{2}[/.-][0-9]{2})\\D",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.12
+  },
+  {
+   "site": "core.py:207:<module>",
+   "pattern": "([0-9]{4})[/.-]([0-9]{2})[/.-]([0-9]{2})",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "core.py:208:<module>",
+   "pattern": "\\D([0-3]?[0-9][/.-][0-1]?[0-9][/.-][0-9]{4})\\D",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "core.py:209:<module>",
+   "pattern": "((?:199[0-9]|20[0-3][0-9]))\\D?$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "core.py:210:<module>",
+   "pattern": "(\\D19[0-9]{2}[01][0-9][0-3][0-9]\\D|\\D20[0-9]{2}[01][0-9][0-3][0-",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.12
+  },
+  {
+   "site": "core.py:213:<module>",
+   "pattern": "((?:199[0-9]|20[0-3][0-9]))([01][0-9])([0-3][0-9])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "core.py:214:<module>",
+   "pattern": "\\D([0-3]?[0-9]/[0-1]?[0-9]/[0129][0-9]|[0-3][0-9]\\.[01][0-9]\\.[0",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "core.py:217:<module>",
+   "pattern": "([0-9]{2})$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "core.py:218:<module>",
+   "pattern": "\\D([12][0-9]{3}[/.-](?:1[0-2]|0[1-9]))\\D",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.14
+  },
+  {
+   "site": "core.py:219:<module>",
+   "pattern": "((?:199[0-9]|20[0-3][0-9]))[/.-](1[0-2]|0[1-9])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "core.py:220:<module>",
+   "pattern": "\\D([0-1]?[0-9][/.-][12][0-9]{3})\\D",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "core.py:221:<module>",
+   "pattern": "(?<!w3.org)\\D((?:199[0-9]|20[0-3][0-9]))\\D",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "core.py:244:<module>",
+   "pattern": "[Mm]eta|time|publish|footer",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "core.py:245:<module>",
+   "pattern": "info|post_detail|block-content|byline|subline|posted|submitted|c",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "json_metadata.py:86:<module>",
+   "pattern": "\"author\":[^}[]+?\"name?\\\\?\": ?\\\\?\"([^\"\\\\]+)|\"author\"[^}[]+?\"names",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "json_metadata.py:87:<module>",
+   "pattern": "\"[Pp]erson\"[^}]+?\"names?\".+?\"([^\"]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "json_metadata.py:88:<module>",
+   "pattern": ",?(?:\"\\w+\":?[:|,\\[])?{?\"@type\":\"(?:[Ii]mageObject|[Oo]rganizatio",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.17
+  },
+  {
+   "site": "json_metadata.py:91:<module>",
+   "pattern": "\"publisher\":[^}]+?\"name?\\\\?\": ?\\\\?\"([^\"\\\\]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "json_metadata.py:92:<module>",
+   "pattern": "\"@type\"\\s*:\\s*(?:\"([^\"]*)\"|\\[([^\\]]*)\\])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.12
+  },
+  {
+   "site": "json_metadata.py:93:<module>",
+   "pattern": "\"articleSection\"\\s*:\\s*(?:\"([^\"\\\\]+)|\\[([^\\]]*)\\])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "json_metadata.py:94:<module>",
+   "pattern": "\"([^\"\\\\]+)\"",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "json_metadata.py:95:<module>",
+   "pattern": "^https?://(?:www\\.)?schema\\.org",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "json_metadata.py:96:<module>",
+   "pattern": "\\\\u([0-9a-fA-F]{4})",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "json_metadata.py:102:<module>",
+   "pattern": "\"@type\":\"[Aa]rticle\", ?\"name\": ?\"([^\"\\\\]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "json_metadata.py:103:<module>",
+   "pattern": "\"headline\": ?\"([^\"\\\\]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "json_metadata.py:106:<module>",
+   "pattern": "^(?:(?:[\\w\u00e4\u00f6\u00fc\u00df]+\\s+){0,4}?by(?:\\s+|$)|([a-z\u00e4\u00f6\u00fc\u00df]+(ed|t))? ?(writ",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.48
+  },
+  {
+   "site": "json_metadata.py:110:<module>",
+   "pattern": "(?:\\b\\d.|\\d+\\s).*$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "json_metadata.py:111:<module>",
+   "pattern": "@[\\w]+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "json_metadata.py:112:<module>",
+   "pattern": "[._+]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "json_metadata.py:113:<module>",
+   "pattern": "[\"\u2018({\\[\u2019\\'][^\"]+?[\u2018\u2019\"\\')\\]}]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.35
+  },
+  {
+   "site": "json_metadata.py:114:<module>",
+   "pattern": "[^\\w]+$|[:()?*$#!%/<>{}~\u00bf]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "json_metadata.py:115:<module>",
+   "pattern": "\\b\\s+(am|on|for|at|in|to|from|of|via|with|\u2014|-|\u2013)\\s+(.*)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.19
+  },
+  {
+   "site": "json_metadata.py:116:<module>",
+   "pattern": "\\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}\\b",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "json_metadata.py:117:<module>",
+   "pattern": "/|;|,|\\||&|(?:^|\\W)[ua]nd(?:$|\\W)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "json_metadata.py:118:<module>",
+   "pattern": "\\s+(?:in|reporting\\s+from)\\s+[A-Z\u00c0-\u00de][^,;|/&]*?(?:,\\s*[A-Z\u00c0-\u00de][^",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.21
+  },
+  {
+   "site": "json_metadata.py:122:<module>",
+   "pattern": "[\u2700-\u27be\ud83d\ude00-\ud83d\ude4f\u2600-\u26ff\ud83c\udf00-\ud83d\uddff\ud83e\udd00-\ud83e\uddff\ud83e\ude70-\ud83e\udeff\ud83d\ude80-\ud83d\udeff]+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "metadata.py:49:<module>",
+   "pattern": "https?://(?:www\\.|w[0-9]+\\.)?([^/]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "metadata.py:51:<module>",
+   "pattern": "(\"(?:\\\\.|[^\"\\\\])*\")|\\s",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.1
+  },
+  {
+   "site": "metadata.py:53:<module>",
+   "pattern": "^\\s*(?:(?://|/\\*)\\s*)?(?:<!\\[CDATA\\[|<!--)(?:\\s*\\*/)?|(?:(?://|/",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.18
+  },
+  {
+   "site": "metadata.py:58:<module>",
+   "pattern": "(?:\\s+[\u2013\u2022\u00b7\u2014|\u2044*\u22c6~\u2039\u00ab<\u203a\u00bb>:-])+\\s+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "metadata.py:59:<module>",
+   "pattern": "\\W+",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "metadata.py:62:<module>",
+   "pattern": "(?:[\\w-]+\\.)+(?:[^\\W\\d_]{2,}|xn--[a-z\\d-]+)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "metadata.py:64:<module>",
+   "pattern": "[\"\\']",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "metadata.py:66:<module>",
+   "pattern": "/(by-nc-nd|by-nc-sa|by-nc|by-nd|by-sa|by|zero)/([1-9]\\.[0-9])",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "metadata.py:67:<module>",
+   "pattern": "(cc|creative commons) (by-nc-nd|by-nc-sa|by-nc|by-nd|by-sa|by|ze",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.14
+  },
+  {
+   "site": "metadata.py:256:<module>",
+   "pattern": "\\s*(?:[|\u2013\u2014\u2022\u00b7~\u00bb\u203a\u00ab\u2039-]|\\s:)(?:\\s+|$)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.24
+  },
+  {
+   "site": "metadata.py:258:<module>",
+   "pattern": "(?:\\s[|\u2013\u2014\u2022\u00b7~:\u00bb\u203a/-]|:)\\s*$",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "core.py:126:<module>",
+   "pattern": "\"@type\"\\s*:\\s*\"DiscussionForumPosting\"|\"@type\"\\s*:\\s*\\[[^\\]]*\"Di",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.12
+  },
+  {
+   "site": "_options.py:14:<module>",
+   "pattern": "\\d{4}-\\d{2}-\\d{2}",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "_py_warnings.py:283:filterwarnings",
+   "pattern": "trafilatura_rs reproduces",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "metadata.py:500:extract_catstags",
+   "pattern": "^(?:tag|postmeta|meta)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "metadata.py:500:extract_catstags",
+   "pattern": "^(?:post-?info|post-?meta|meta|entry-meta|entry-info|entry-utili",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.13
+  },
+  {
+   "site": "htmlprocessing.py:188:prune_unwanted_nodes",
+   "pattern": "mvp-post-add-(?:box|wrap)|infinite-?scroll",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "main_extractor.py:844:extract_comments",
+   "pattern": "comment-?list",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "main_extractor.py:844:extract_comments",
+   "pattern": "comment-page|comments-content|post-comments",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.14
+  },
+  {
+   "site": "main_extractor.py:844:extract_comments",
+   "pattern": "^comment[s-]",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "main_extractor.py:844:extract_comments",
+   "pattern": "^Comments|article-comments",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "main_extractor.py:844:extract_comments",
+   "pattern": "^(?:comol|disqus_thread|dsq-comments)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.09
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "(?:entry|article|art)-content|article__content|article(?:-|__)?b",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.15
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "post[-_]text|post-body|post-?entry|post[-_]?content|postContent|",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.29
+  },
+  {
+   "site": "trafilatura_patches.py:71:_patched_prune_unwanted_nodes",
+   "pattern": "cookie",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.04
+  },
+  {
+   "site": "trafilatura_patches.py:71:_patched_prune_unwanted_nodes",
+   "pattern": "^hide-|comments-title|nocomments|-reply-|message|akismet|suggest",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.35
+  },
+  {
+   "site": "trafilatura_patches.py:71:_patched_prune_unwanted_nodes",
+   "pattern": "hidden",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.02
+  },
+  {
+   "site": "trafilatura_patches.py:71:_patched_prune_unwanted_nodes",
+   "pattern": "reader-comments|akismet",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.05
+  },
+  {
+   "site": "htmlprocessing.py:188:prune_unwanted_nodes",
+   "pattern": "^(?:[Cc]omment(?!ary)|comol|disqus_thread|dsq-comments)",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.11
+  },
+  {
+   "site": "htmlprocessing.py:188:prune_unwanted_nodes",
+   "pattern": "^[Cc]omment(?!ary)|(?:article|post)-comments",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "^primary|story-body",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "fulltext",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.03
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "^article |post-bodycopy|story-?content|(?:theme|blog|section|sin",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.16
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "content-main|content-body|contentBody",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.07
+  },
+  {
+   "site": "main_extractor.py:718:_extract",
+   "pattern": "content[-_]main|content(?:-|__)body",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.08
+  },
+  {
+   "site": "_strptime.py:486:compile",
+   "pattern": "(?P<Y>\\d\\d\\d\\d)-(?P<m>1[0-2]|0[1-9]|[1-9])-(?P<d>3[0-1]|[1-2]\\d|",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.15
+  },
+  {
+   "site": "trafilatura_patches.py:63:_patched_prune_unwanted_nodes",
+   "pattern": "comments-title|nocomments|-reply-|message|signin",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.12
+  },
+  {
+   "site": "trafilatura_patches.py:63:_patched_prune_unwanted_nodes",
+   "pattern": "^reply-|akismet",
+   "str_calls": 1,
+   "compiles": 1,
+   "compile_ms": 0.06
+  }
+ ]
+}

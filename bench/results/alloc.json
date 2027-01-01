@@ -1,0 +1,17 @@
+{
+ "note": "allocators are preloaded via LD_PRELOAD by the parent shell; this script does not preload them itself",
+ "extract": {
+  "n": 60,
+  "median_ms": 171.4,
+  "throughput_pages_per_s": 35.0,
+  "self_maxrss_kb": 65640
+ },
+ "batch": {
+  "n": 16,
+  "ok": true,
+  "wall_ms": 1508.7,
+  "pages_per_s": 10.61,
+  "self_maxrss_kb": 68996,
+  "children_maxrss_kb": 0
+ }
+}

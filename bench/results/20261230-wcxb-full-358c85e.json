@@ -1,0 +1,273 @@
+{
+  "suite": "quality_wcxb",
+  "ts": "2026-12-30T18:00:29.095852+00:00",
+  "meta": {
+    "dataset": "WCXB-dev",
+    "pages": 1497,
+    "subset": "dev-1497",
+    "smoke": "full dev split",
+    "command": "~/.venv wrapper: evaluate.py --split dev --results <results.json> --per-type",
+    "evaluate_py_sha256": "ae4ad6299e190177fbb04a7c1190077fc6086b3fa0f31fb37a6538a5e979c559",
+    "python": "project venv python (path elided)",
+    "extraction": "crawl.adapters.extract.TrafilaturaExtractPort on crawl.pipeline._extract_body(body), url from GT",
+    "markdown_scoring": "evaluate.py over GT main_content_markdown (scratch copy only)",
+    "pages_failed": 0,
+    "thermal": "EC-clamped i5-8350U: absolute numbers inflated ~2.4-4x; paired A/B only"
+  },
+  "rows": [
+    {
+      "metric": "text_f1",
+      "value": 0.8112,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_precision",
+      "value": 0.8089,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_recall",
+      "value": 0.8719,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_with_snippets",
+      "value": 0.768,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_without_snippets",
+      "value": 0.196,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "article",
+      "value": 0.921,
+      "n": 793,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "forum",
+      "value": 0.721,
+      "n": 113,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "product",
+      "value": 0.575,
+      "n": 119,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "collection",
+      "value": 0.571,
+      "n": 117,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "listing",
+      "value": 0.605,
+      "n": 99,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "documentation",
+      "value": 0.901,
+      "n": 91,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "text_f1",
+      "page_type": "service",
+      "value": 0.76,
+      "n": 165,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "value": 0.8049,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_precision",
+      "value": 0.8472,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_recall",
+      "value": 0.8232,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_with_snippets",
+      "value": 0.605,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_without_snippets",
+      "value": 0.075,
+      "n": 1497,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "article",
+      "value": 0.929,
+      "n": 793,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "forum",
+      "value": 0.693,
+      "n": 113,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "product",
+      "value": 0.616,
+      "n": 119,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "collection",
+      "value": 0.517,
+      "n": 117,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "listing",
+      "value": 0.535,
+      "n": 99,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "documentation",
+      "value": 0.868,
+      "n": 91,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    },
+    {
+      "metric": "markdown_f1",
+      "page_type": "service",
+      "value": 0.752,
+      "n": 165,
+      "dataset": "WCXB-dev",
+      "pages": 1497,
+      "subset": "dev-1497",
+      "gt_field": "main_content_markdown",
+      "tool": "evaluate.py (unmodified, sha256 verified)"
+    }
+  ]
+}

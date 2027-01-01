@@ -1,0 +1,26 @@
+[importlinter]
+root_package = crawl
+
+[importlinter:contract:1]
+name = layers
+type = layers
+layers =
+    crawl.api
+    crawl.pipeline
+    crawl.resources
+    crawl.adapters
+    crawl.ports
+    crawl._internal
+    crawl.state
+    crawl.events
+    crawl.schema
+    crawl.net
+    crawl.config
+
+[importlinter:contract:2]
+name = no side engine
+type = forbidden
+source_modules =
+    crawl.adapters
+forbidden_modules =
+    crawl.pipeline

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "117733795003062035",
+  "username": "NatalieGrayYes",
+  "acct": "user1@example.org",
+  "display_name": "Natalie Gray",
+  "locked": false,
+  "bot": false,
+  "discoverable": false,
+  "indexable": false,
+  "group": false,
+  "created_at": "2026-12-05T00:00:00.000Z",
+  "note": "<p>🎥 YouTuber, 🎙 Broadcast Engineer<br>📱 <span class=\"h-card\" translate=\"no\"><a href=\"https://chaos.social/@NatalieGrayYes\" class=\"u-url mention\" rel=\"nofollow noopener\" target=\"_blank\">@<span>NatalieGrayYes</span></a></span> on everything<br><a href=\"http://natgray.co.uk\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">http://</span><span class=\"\">natgray.co.uk</span><span class=\"invisible\"></span></a></p>",
+  "url": "https://chaos.social/@NatalieGrayYes",
+  "uri": "https://chaos.social/ap/users/117733771123742683",
+  "avatar": "https://files.mastodon.social/cache/accounts/avatars/117/733/795/003/062/035/original/03500ceb3a85cdf8.png",
+  "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/117/733/795/003/062/035/original/03500ceb3a85cdf8.png",
+  "avatar_description": "Portrait photo of me in a blue/white starry dress, standing in front of a stripey orange/pink/blue artwork",
+  "header": "https://mastodon.social/headers/original/missing.png",
+  "header_static": "https://mastodon.social/headers/original/missing.png",
+  "header_description": "",
+  "followers_count": 1784,
+  "following_count": 1,
+  "statuses_count": 0,
+  "last_status_at": null,
+  "hide_collections": false,
+  "show_media": true,
+  "show_media_replies": false,
+  "show_featured": true,
+  "feature_approval": {
+   "automatic": [
+    "disabled"
+   ],
+   "manual": [],
+   "current_user": "denied"
+  },
+  "emojis": [],
+  "fields": [
+   {
+    "name": "Pronouns",
+    "value": "she/her",
+    "verified_at": null
+   }
+  ]
+ },
+ {
+  "id": "117711791546299047",
+  "username": "FemkeHalsema",
+  "acct": "alderwoman@example.org",
+  "display_name": "FemkeHalsema",
+  "locked": false,
+  "bot": false,
+  "discoverable": true,
+  "indexable": true,
+  "group": false,
+  "created_at": "2026-12-01T00:00:00.000Z",
+  "note": "<p>❌ Burgemeester van gemeente Amsterdam<br>❌ Mayor of Amsterdam<br>❌ Je hebt als overheid je burgers te vertrouwen ⤵️<br><a href=\"https://openresearch.amsterdam/image/2022/11/7/220221027_raadsinformatiebrief_vertrouwen_burger_overheid.pdf\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">openresearch.amsterdam/image/2</span><span class=\"invisible\">022/11/7/220221027_raadsinformatiebrief_vertrouwen_burger_overheid.pdf</span></a></p>",
+  "url": "https://social.amsterdam.nl/@FemkeHalsema",
+  "uri": "https://social.amsterdam.nl/ap/users/117711031598738722",
+  "avatar": "https://files.mastodon.social/cache/accounts/avatars/117/711/791/546/299/047/original/6d5a1acd6c70f47b.png",
+  "avatar_static": "https://files.mastodon.social/cache/accounts/avatars/117/711/791/546/299/047/original/6d5a1acd6c70f47b.png",
+  "avatar_description": "Portretfoto van burgemeester  Femke Halsema.",
+  "header": "https://files.mastodon.social/cache/accounts/headers/117/711/791/546/299/047/original/21e3ae599c0369c5.png",
+  "header_static": "https://files.mastodon.social/cache/accounts/headers/117/711/791/546/299/047/original/21e3ae599c0369c5.png",
+  "header_description": "Vier wapperende Amsterdamse vlaggen.",
+  "followers_count": 1843,
+  "following_count": 36,
+  "statuses_count": 4,
+  "last_status_at": "2026-12-04",
+  "hide_collections": false,
+  "show_media": true,
+  "show_media_replies": true,
+  "show_featured": true,
+  "feature_approval": {
+   "automatic": [
+    "public"
+   ],
+   "manual": [],
+   "current_user": "denied"
+  },
+  "emojis": [],
+  "fields": [
+   {
+    "name": "Persoonlijke pagina",
+    "value": "<a href=\"https://www.amsterdam.nl/bestuur-organisatie/college/burgemeester/\" rel=\"nofollow noopener\" translate=\"no\" target=\"_blank\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">amsterdam.nl/bestuur-organisat</span><span class=\"invisible\">ie/college/burgemeester/</span></a>",
+    "verified_at": null
+   }
+  ]
+ }
+]

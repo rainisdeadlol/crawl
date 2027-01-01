@@ -1,0 +1,156 @@
+[project]
+name = "slash-crawl"
+version = "0.2.3"
+description = "Web extraction engine: HTTP, JS rendering, PDF/OCR, SPA route data, archive recovery. CLI + Python API."
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Rain" }]
+keywords = [
+  "scraping",
+  "web-scraping",
+  "crawler",
+  "data-extraction",
+  "cli",
+  "pdf",
+  "ocr",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+  "Topic :: Text Processing :: Markup :: HTML",
+]
+requires-python = ">=3.12"
+dependencies = [
+  "pebble",
+  "aiolimiter",
+  "trafilatura>=2.4.0",
+  "lxml>=6.2.1",
+  "python-lolhtml",
+  "diskcache",
+  "pypdfium2",
+  "pdfplumber",
+  "curl_cffi",
+  "cssselect>=1.2.0",
+  "pdf-inspector>=1.27.1",
+  "zstandard; python_version < '3.14'",
+]
+
+[project.optional-dependencies]
+# Browser rendering is opt-in: the default install never renders (the browser
+# binary is a separate download anyway), and the CDP driver is 141MB.
+render = ["patchright>=1.66.1"]
+# WebMainBench's canonical markdown protocol (CRAWL_WMB_MD_MODE=official_h2t).
+# html2text 2025.4.15 is GPL-3.0-or-later: opt-in only, never bundled, never
+# imported unless the mode is selected. Installing this extra is a license
+# decision for the operator; the default renderer needs nothing here.
+wmb = ["html2text>=2025.4.15"]
+
+[project.scripts]
+crawl = "crawl.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rainisdeadlol/crawl"
+Repository = "https://github.com/rainisdeadlol/crawl"
+Issues = "https://github.com/rainisdeadlol/crawl/issues"
+Changelog = "https://github.com/rainisdeadlol/crawl/blob/master/CHANGELOG.md"
+
+[tool.hatch.build.targets.sdist]
+# Public source distribution: package, tests, docs. verify/, bench/ and eval/
+# ship because tests/ imports them: an sdist whose test suite cannot import
+# is broken. Research notes never ship.
+# Excluded: generated or local-only content that must never ship. RAW/ and
+# fixtures/ are produced by the suites at run time; war/ is an internal
+# research ledger. hatchling's glob include bypasses nested .gitignore files,
+# so these need explicit excludes here.
+exclude = [
+  "/bench/comprehensive/RAW",
+  "/bench/comprehensive/fixtures",
+  "/bench/war",
+  "/eval/research",
+]
+include = [
+  "/crawl",
+  "/tests",
+  "/docs",
+  "/references",
+  "/scripts",
+  "/verify",
+  "/bench",
+  "/eval",
+  "/README.md",
+  "/CHANGELOG.md",
+  "/CONTRIBUTING.md",
+  "/DESIGN.md",
+  "/LICENSE",
+  "/NOTICE",
+  "/ACKNOWLEDGMENTS.md",
+  "/SECURITY.md",
+  "/SKILL.md",
+  "/Makefile",
+  "/pyproject.toml",
+  "/uv.lock",
+  "/.python-version",
+  "/.gitignore",
+]
+
+[tool.pytest.ini_options]
+# A pinned seed makes test ORDER identical on every machine: order-dependent
+# bugs (module-state leaks) then reproduce locally instead of flip-flopping
+# in CI. pytest-randomly still reshuffles between items; the seed pins the
+# shuffle so a red battery is bisectable.
+addopts = "--randomly-seed=24"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["crawl"]
+exclude = ["crawl/fixtures"]
+
+[dependency-groups]
+dev = [
+    "import-linter>=2.17",
+    "pytest>=9.2.0",
+    "pytest-randomly",
+    "pytest-cov",
+    "ruff",
+    # Engine-option tests drive playwright directly; no crawl/ import site.
+    "playwright",
+    # Render-lane tests drive patchright; runtime ships it only via [render].
+    "patchright>=1.66.1",
+    # Test-time PDF builder only (fixtures): AGPL, never bundled or shipped;
+    # the runtime PDF engine is pypdfium2. License-policy test enforces the
+    # runtime/dev boundary.
+    "PyMuPDF",
+    # The [wmb] extra's html2text (GPL-3.0-or-later): dev-only so the
+    # canonical-markdown tests run instead of skipping. Never bundled; the
+    # license-policy test enforces the boundary.
+    "html2text>=2025.4.15",
+    # Runtime dep only under python_version < '3.14' (cache zstd fallback);
+    # listed here so the license gate can read its BSD-3 metadata on 3.14,
+    # where the runtime marker keeps it out of a fresh install. On 3.12/3.13
+    # it installs as a runtime dependency and the gate reads that metadata.
+    "zstandard",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# the bench and probe scripts manipulate sys.path before importing and
+# import optional engines purely as availability probes
+"bench/*.py" = ["E402", "F401"]
+

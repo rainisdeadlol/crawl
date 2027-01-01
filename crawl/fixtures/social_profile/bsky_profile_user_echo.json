@@ -1,0 +1,51 @@
+{
+ "did": "did:plc:ragtjsm2j2vknwkz3zp4oxrd",
+ "handle": "user_echo.com",
+ "displayName": "P(aul) Frazee",
+ "pronouns": "he/him",
+ "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ragtjsm2j2vknwkz3zp4oxrd/bafkreiavsw7yv2krrcv6oac7miximpti6a5fi4zcjlxdttvsa42vmvzhb4",
+ "associated": {
+  "lists": 8,
+  "feedgens": 15,
+  "starterPacks": 4,
+  "labeler": false,
+  "chat": {
+   "allowIncoming": "following"
+  },
+  "activitySubscription": {
+   "allowSubscriptions": "followers"
+  }
+ },
+ "labels": [],
+ "createdAt": "2022-11-17T00:35:16.391Z",
+ "verification": {
+  "verifications": [
+   {
+    "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+    "issuerDisplayName": "Bluesky",
+    "issuerHandle": "bsky.app",
+    "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mvl2gly6is2j",
+    "isValid": true,
+    "createdAt": "2026-09-15T16:32:35.223Z"
+   }
+  ],
+  "verifiedStatus": "valid",
+  "trustedVerifierStatus": "none"
+ },
+ "description": "CTO at Bluesky. Not a nerd.",
+ "indexedAt": "2026-11-05T15:32:17.285Z",
+ "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:ragtjsm2j2vknwkz3zp4oxrd/bafkreiai3mohqwakra23zdvgihyvyizjdfnf2plev7er5qbzkttgqm5nsy",
+ "followersCount": 310255,
+ "followsCount": 725,
+ "postsCount": 40696,
+ "links": [
+  {
+   "uri": "at://did:plc:ragtjsm2j2vknwkz3zp4oxrd/app.bsky.actor.link/3myibnnpebk2s",
+   "cid": "bafyreia7m6fvsa3276pkr2yma6eqhzgj4zv2qby3i2gmrffmkfghwsa3uy",
+   "url": "https://user_echo.leaflet.pub/",
+   "title": "Paul's Leaflets",
+   "icon": "https://cdn.bsky.app/img/avatar/plain/did:plc:ragtjsm2j2vknwkz3zp4oxrd/bafkreicd2nxdme5xf5ni4edvk7plmbmcbmt5m4slhzad7yisrxdtzjsagy",
+   "labels": []
+  }
+ ]
+}

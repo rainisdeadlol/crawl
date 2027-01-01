@@ -1,0 +1,12 @@
+[
+ {
+  "pattern": "A_pool_one_session_each",
+  "elapsed_ms": 50.7,
+  "max_concurrent_tcp": 16
+ },
+ {
+  "pattern": "B_one_multiplexed_session",
+  "elapsed_ms": 36.4,
+  "max_concurrent_tcp": 10
+ }
+]

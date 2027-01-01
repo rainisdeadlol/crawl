@@ -1,0 +1,11 @@
+crawl
+Copyright 2026 Rain
+
+This product includes third-party software under its own licenses; see
+ACKNOWLEDGMENTS.md for the projects, their licenses, and what they enable.
+The Apache License 2.0 applies to the original code in this repository and
+does not relicense third-party components.
+
+Benchmark extra: html2text (Alireza Savand / Aaron Swartz) is GPL-3.0-or-later.
+It is not bundled or installed by default; it is used only from the [wmb]
+extra when CRAWL_WMB_MD_MODE=official_h2t, and it keeps its own license.

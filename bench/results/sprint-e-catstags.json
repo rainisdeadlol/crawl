@@ -1,0 +1,9 @@
+{
+ "kind": "catstags",
+ "pages": 8,
+ "calls": 15,
+ "total_ms": 32.63,
+ "regex_search_ms": 0.21,
+ "regex_search_calls": 106,
+ "xpath_plus_blocktext_ms": 32.42
+}
