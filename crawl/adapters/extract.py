@@ -39,6 +39,7 @@ from crawl._internal.structured_blocks import (
 from crawl.adapters.extract_chrome import (  # noqa: F401 - re-exported for the existing importers
     _CATALOG_ADDITION_MAX,
     _CATALOG_CHROME_RATIO,
+    _CATALOG_JUNK_BASELINE_CHROME,
     _CATALOG_LEN_ALPHA,
     _CATALOG_NON_LANE_TYPES,
     _CHROME_TOKENS,
@@ -422,6 +423,26 @@ class TrafilaturaExtractPort(ExtractPort):
         # A swap that invents vocabulary the baseline never had is shipping
         # page furniture (rails, comment spam), not recovering content.
         if _addition_rate(record.text, swapped.text) > _CATALOG_ADDITION_MAX:
+            # ...unless the baseline is itself junk. A chrome-dominated pick
+            # holds a handful of token occurrences, so the rate's denominator
+            # is tiny and any real recovery rates 2-8.5x the ceiling
+            # (measured: WCXB 3067 shipped a 448-char Steam footer while the
+            # swap carried 0.60 of the page). Adopt the swap when it moves
+            # toward content: the baseline is majority chrome, the swap is
+            # strictly less chrome, and the swap covers no less page prose.
+            # The intended rejection (WCXB 4495: swap covers less) still fails.
+            document = _parse(_strip_noise(html))
+            if document is not None:
+                chrome = _chrome_text(document)
+                prose_texts = _prose_texts(document)
+                base_chrome = _chrome_ratio(document, record.text, chrome)
+                if (
+                    base_chrome >= _CATALOG_JUNK_BASELINE_CHROME
+                    and _chrome_ratio(document, swapped.text, chrome) < base_chrome
+                    and prose_coverage(document, swapped.text, prose_texts)
+                    >= prose_coverage(document, record.text, prose_texts)
+                ):
+                    return swapped
             return record
         return swapped
 

@@ -333,6 +333,13 @@ _CATALOG_LEN_ALPHA = 0.45
 _CATALOG_ADDITION_MAX = 0.10
 
 
+# A baseline at or above this chrome share is junk (the pick IS the page
+# furniture), so the addition rate against it is meaningless. Measured on the
+# WCXB wrong-block class: junk baselines rate 0.51-0.77 chrome, the one swap
+# that must stay rejected sits at 0.34.
+_CATALOG_JUNK_BASELINE_CHROME = 0.5
+
+
 _TRIM_CHROME_RATIO = 0.32
 
 
